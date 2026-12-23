@@ -16,4 +16,4 @@ section{padding-block:clamp(72px,10vw,150px)}h2{font-size:clamp(2.1rem,4.6vw,4re
 @media(max-width:800px){.tete nav{display:none}.tete{gap:14px}.tete .b{padding:12px 16px}}
 @media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.m{animation:monte linear both;animation-timeline:view();animation-range:entry 0% entry 45%}@keyframes monte{from{opacity:.15;transform:translateY(28px)}}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-.avis{background:#0b0d11;color:#fff;font:500 .9375rem/1.4 system-ui,sans-serif;text-align:center;padding:9px 16px}
+.avis{background:#0b0d11;color:#fff;font:500 .9375rem/1.4 system-ui,sans-serif;text-align:center;text-wrap:balance;padding:9px 16px}
