@@ -1,0 +1,146 @@
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const borne = (x) => Math.min(1, Math.max(0, x));
+const euros = (n) => `${n.toLocaleString("fr-FR")}\u00a0€`;
+
+const METIERS = {
+  couvreur: { nom: "Toitures Lagrave", ville: "Bordeaux", libelle: "Couvreur", titre: "Votre toit, réparé avant la prochaine pluie", teinte: "#8c2f1f", liste: ["Réparation de fuites", "Réfection de toiture", "Zinguerie et gouttières"] },
+  macon: { nom: "Maçonnerie Ferrand", ville: "Libourne", libelle: "Maçon", titre: "Vos murs, montés droit et pour longtemps", teinte: "#1f4468", liste: ["Extension de maison", "Murs et clôtures", "Dalles et terrasses"] },
+  metallier: { nom: "Atelier Vasseur", ville: "Arcachon", libelle: "Métallier", titre: "Portails et escaliers faits sur mesure", teinte: "#22262d", liste: ["Portails, garde-corps", "Escaliers en acier", "Verrières d'atelier"] },
+  renovation: { nom: "Rénovation Castan", ville: "Mérignac", libelle: "Rénovation", titre: "Votre intérieur refait, un seul interlocuteur", teinte: "#96420a", liste: ["Cuisine, salle de bains", "Cloisons et isolation", "Sols et peinture"] },
+};
+
+const essai = $("#essai"), maq = $(".maq");
+if (essai) {
+  const nom = $("#nom"), ville = $("#ville"), pause = $(".pause");
+  let courant = "couvreur", minuteur = null;
+  const ecrire = (cible, texte) => {
+    const el = $(cible, maq);
+    if (el.textContent === texte) return;
+    el.textContent = texte;
+    el.classList.remove("swap"); void el.offsetWidth; el.classList.add("swap");
+  };
+  const montrer = (cle) => {
+    const m = METIERS[cle];
+    if (cle !== courant) {
+      const apres = $(`.c-photo [data-m=${cle}]`, maq);
+      apres.loading = "eager";
+      $(".c-photo .on", maq).classList.remove("on");
+      apres.classList.add("on");
+    }
+    courant = cle;
+    maq.style.setProperty("--teinte", m.teinte);
+    ecrire("[data-titre]", m.titre);
+    $("[data-metier]", maq).textContent = m.libelle;
+    $$(".c-carte li", maq).forEach((li, i) => (li.textContent = m.liste[i]));
+    $(`#essai [value=${cle}]`).checked = true;
+    nom.placeholder = m.nom; ville.placeholder = m.ville;
+    $("[data-nom]", maq).textContent = nom.value.trim() || m.nom;
+    $("[data-ville]", maq).textContent = ville.value.trim() || m.ville;
+  };
+  const arreter = () => { clearInterval(minuteur); minuteur = null; pause.hidden = true; };
+  const suivant = () => {
+    if (document.hidden || scrollY > innerHeight * 1.4) return;
+    const cles = Object.keys(METIERS), cle = cles[(cles.indexOf(courant) + 1) % cles.length];
+    const img = $(`.c-photo [data-m=${cle}]`, maq);
+    img.loading = "eager";
+    if (img.complete && img.naturalWidth) montrer(cle);
+  };
+  if (calme) pause.hidden = true; else minuteur = setInterval(suivant, 4600);
+  pause.addEventListener("click", arreter);
+  essai.addEventListener("focusin", arreter);
+  essai.addEventListener("pointerdown", arreter);
+  essai.addEventListener("input", () => montrer(new FormData(essai).get("metier")));
+  essai.addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (nom.value.trim()) $("#c-nom").value = nom.value.trim();
+    if (ville.value.trim()) $("#c-ville").value = ville.value.trim();
+    $("#c-metier").value = METIERS[courant].libelle;
+    $("#contact").scrollIntoView();
+    $(!nom.value.trim() ? "#c-nom" : !ville.value.trim() ? "#c-ville" : "#c-mot").focus({ preventScroll: true });
+  });
+}
+
+let formule = "";
+const tarifs = $("#tarifs");
+if (tarifs) {
+  const pages = $("#pages"), entretien = $("#entretien");
+  let touche = false;
+  const calculer = () => {
+    const f = $("[name=formule]:checked"), n = Number(pages.value);
+    $("#total").textContent = euros(Number(f.value) + n * 80);
+    $("#mensuel").textContent = entretien.checked ? "puis 39\u00a0€ par mois" : "sans abonnement";
+    if (touche) formule = `${f.dataset.n}${n ? `, ${n} page${n > 1 ? "s" : ""} en plus` : ""}${entretien.checked ? ", avec entretien" : ""}, soit ${euros(Number(f.value) + n * 80)}${entretien.checked ? " puis 39\u00a0€ par mois" : ""}`;
+  };
+  tarifs.addEventListener("change", () => { touche = true; calculer(); });
+  $$(".pas button").forEach((b) => b.addEventListener("click", () => { pages.value = Math.min(10, Math.max(0, Number(pages.value) + Number(b.dataset.d))); touche = true; calculer(); }));
+  $(".total .btn").addEventListener("click", () => { touche = true; calculer(); });
+}
+
+const demande = $("#demande");
+demande?.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(demande));
+  const manque = ["nom", "metier", "ville"].find((c) => !d[c].trim());
+  $(".err", demande).hidden = !manque;
+  if (manque) return demande.elements[manque].focus();
+  const l = ["Bonjour,", "", "Je souhaite recevoir une maquette gratuite.", "", `Entreprise : ${d.nom}`, `Métier : ${d.metier}`, `Ville : ${d.ville}`];
+  if (formule) l.push(`Formule envisagée : ${formule}`);
+  if (d.mot.trim()) l.push("", d.mot.trim());
+  location.href = `mailto:contact@safetonestudio.com?subject=${encodeURIComponent(`Maquette pour ${d.nom}`)}&body=${encodeURIComponent(l.join("\r\n"))}`;
+});
+$(".copy")?.addEventListener("click", async (e) => {
+  try { await navigator.clipboard.writeText("contact@safetonestudio.com"); e.target.textContent = "Adresse copiée"; }
+  catch { e.target.textContent = "Copie impossible"; }
+});
+
+$$(".b").forEach((b) => b.addEventListener("pointermove", (e) => {
+  const r = b.getBoundingClientRect();
+  b.style.setProperty("--x", `${e.clientX - r.left}px`); b.style.setProperty("--y", `${e.clientY - r.top}px`);
+}));
+
+if (!calme && "IntersectionObserver" in window) {
+  const vue = new IntersectionObserver((l) => l.forEach((x) => { if (x.isIntersecting) { x.target.classList.add("in"); vue.unobserve(x.target); } }), { rootMargin: "0px 0px -7% 0px" });
+  [".atouts .tete>*", ".b", ".real .tete>*", ".deviso", ".tarifs .tete>*", ".plan", ".calcul>*", ".faq h2,.faq details", ".ct>*,.contact form", ".nom-geant,.pied>*"].forEach((g) => $$(g).forEach((el, i) => { el.style.setProperty("--i", Math.min(i, 5)); el.classList.add("rise"); vue.observe(el); }));
+
+  const frappe = $("[data-frappe]"), bloc = frappe?.closest(".vue");
+  if (bloc) {
+    const texte = frappe.textContent;
+    bloc.classList.add("attente"); frappe.textContent = "";
+    new IntersectionObserver(([x], o) => {
+      if (!x.isIntersecting) return;
+      o.disconnect();
+      let i = 0;
+      const id = setInterval(() => { frappe.textContent = texte.slice(0, ++i); if (i === texte.length) { clearInterval(id); setTimeout(() => bloc.classList.remove("attente"), 250); } }, 48);
+    }, { threshold: .5 }).observe(bloc);
+  }
+}
+
+const barre = $(".bar"), ecrans = $(".ecrans"), etapes = $(".etapes"), atelier = $(".atelier"), scene = $(".scene");
+const pas = $$(".textes li"), defile = $$(".fen img,.tel img");
+let prevu = false;
+const avancer = () => {
+  prevu = false;
+  const H = innerHeight;
+  if (!barre.classList.contains("fixe")) barre.classList.toggle("pleine", scrollY > 40);
+  if (!scene) return;
+  if (!calme) {
+    const debut = scene.offsetTop - H * .62;
+    maq.style.setProperty("--e", (1 - borne((scrollY - Math.max(0, debut)) / (H * .48))).toFixed(4));
+    const r = ecrans.getBoundingClientRect();
+    ecrans.style.setProperty("--p", borne((H - r.top) / (H * .75)).toFixed(4));
+    const p = borne((H * .3 - r.top) / (r.height * .95));
+    for (const i of defile) i.style.transform = `translateY(${-p * Math.max(0, i.offsetHeight - i.parentElement.clientHeight)}px)`;
+  }
+  const e = etapes.getBoundingClientRect(), large = innerWidth > 1000;
+  const q = large ? borne(-e.top / (e.height - H)) : borne((H * .75 - atelier.getBoundingClientRect().top) / (H * .8));
+  const n = Math.min(3, Math.floor(q * 4));
+  atelier.dataset.pas = n;
+  pas.forEach((li, i) => li.classList.toggle("on", i === n));
+};
+const demander = () => { if (!prevu) { prevu = true; requestAnimationFrame(avancer); } };
+addEventListener("scroll", demander, { passive: true });
+addEventListener("resize", demander);
+addEventListener("load", demander);
+avancer();

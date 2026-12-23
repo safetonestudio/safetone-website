@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeTone Studio, sites internet à prix fixe pour artisans</title>
+<meta name="description" content="Sites internet pour artisans du bâtiment, de 450 à 1 200 €. La maquette de votre page d'accueil est gratuite : vous voyez votre site avant de payer.">
+<link rel="canonical" href="https://safetonestudio.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Voyez votre site avant de payer">
+<meta property="og:description" content="Sites internet à prix fixe pour artisans du bâtiment. La maquette est gratuite.">
+<meta property="og:url" content="https://safetonestudio.com/">
+<meta property="og:image" content="https://safetonestudio.com/img/partage.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08090b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="bar">
+  <a class="mark" href="/"><svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M2 5h18v9H2zM23 5h7v9h-7zM2 18h7v9H2zM12 18h18v9H12z" fill="currentColor"/></svg>SafeTone Studio</a>
+  <nav aria-label="Navigation principale">
+    <a href="#atouts">Atouts</a>
+    <a href="#exemple">Réalisations</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <a class="btn" href="#contact">Maquette gratuite</a>
+</header>
+
+<main id="contenu">
+<section class="hero">
+  <canvas class="lueur" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <h1><span class="l"><span>Voyez votre site</span></span> <span class="l"><span>avant de payer</span></span></h1>
+    <p class="lead">SafeTone Studio crée des sites internet à prix fixe pour les artisans du bâtiment. Tapez votre nom, le site prend forme.</p>
+    <form class="essai" id="essai">
+      <div class="champs">
+        <label><span>Entreprise</span><input id="nom" name="nom" type="text" maxlength="26" autocomplete="organization" placeholder="Toitures Lagrave"></label>
+        <label><span>Ville</span><input id="ville" name="ville" type="text" maxlength="22" autocomplete="address-level2" placeholder="Bordeaux"></label>
+        <button class="btn" type="submit">Recevoir ma maquette</button>
+      </div>
+      <fieldset>
+        <legend class="vh">Votre métier</legend>
+        <label><input type="radio" name="metier" value="couvreur" checked><span>Couvreur</span></label>
+        <label><input type="radio" name="metier" value="macon"><span>Maçon</span></label>
+        <label><input type="radio" name="metier" value="metallier"><span>Métallier</span></label>
+        <label><input type="radio" name="metier" value="renovation"><span>Rénovation</span></label>
+      </fieldset>
+    </form>
+  </div>
+  <div class="scene" role="group" aria-label="Aperçu d'un site d'artisan">
+    <div class="maq" data-ui>
+      <div class="c c-fond"></div>
+      <div class="c c-photo">
+        <img class="on" data-m="couvreur" src="/img/couvreurs-1920.webp" width="1920" height="1284" alt="Deux couvreurs au travail sur le faîte d'un toit" fetchpriority="high">
+        <img data-m="macon" src="/img/macon-1400.webp" width="1400" height="1140" alt="Un maçon monte un mur de briques" loading="lazy">
+        <img data-m="metallier" src="/img/metal-1400.webp" width="1400" height="2100" alt="Un soudeur casqué au travail" loading="lazy">
+        <img data-m="renovation" src="/img/outils-1400.webp" width="1400" height="1090" alt="Outils de chantier rangés à plat" loading="lazy">
+      </div>
+      <div class="c c-nav"><b data-nom>Toitures Lagrave</b><i>Travaux</i><i>Réalisations</i><i>Contact</i><em>05 36 49 12 40</em></div>
+      <div class="c c-titre"><p data-titre>Votre toit, réparé avant la prochaine pluie</p><p class="s"><span data-metier>Couvreur</span> à <span data-ville>Bordeaux</span> et alentour</p><span class="cta">Demander un devis</span></div>
+      <div class="c c-carte"><b>Nos travaux</b><ul><li>Réparation de fuites</li><li>Réfection de toiture</li><li>Zinguerie et gouttières</li></ul></div>
+      <div class="c c-appel"><span></span><p><b>Appel d'un client</b>depuis votre site</p></div>
+    </div>
+  </div>
+  <button class="pause" type="button">Mettre en pause</button>
+</section>
+
+<section class="atouts" id="atouts">
+  <div class="tete">
+    <h2>Un site qui travaille pendant vos chantiers</h2>
+    <p class="lead">Un client vous cherche, vous trouve, vous appelle. Chaque page est pensée pour ce trajet, et rien d'autre.</p>
+  </div>
+  <div class="bento">
+    <article class="b b-recherche">
+      <div class="vue" aria-hidden="true">
+        <div class="rech"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13Zm5 11.5 4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span data-frappe>couvreur fuite toiture pessac</span></div>
+        <div class="res"><small>votre-entreprise.fr</small><b>Réparation de fuite à Pessac, Toitures Lagrave</b><p>Couvreur à Bordeaux et Pessac. Recherche de fuite, tuiles, zinguerie. Devis détaillé.</p></div>
+        <div class="res f"><i></i><i></i><i></i></div>
+      </div>
+      <h3>Écrit pour être trouvé</h3>
+      <p>Vos travaux, vos communes, les mots de vos clients. Google comprend ce que vous faites et où.</p>
+    </article>
+    <article class="b b-appel">
+      <div class="vue" aria-hidden="true"><div class="tel2"><small>Appel entrant</small><b>Mme Garnier</b><p>Fuite près de la cheminée</p><div><i class="non"></i><i class="oui"></i></div></div></div>
+      <h3>Un geste pour vous appeler</h3>
+      <p>Le numéro reste sous le pouce, sur toutes les pages.</p>
+    </article>
+    <article class="b b-devis">
+      <div class="vue" aria-hidden="true"><div class="msg m1"><b>Nouvelle demande de devis</b><p>Réfection, 90 m², Talence</p></div><div class="msg m2"><b>Photo jointe</b><img src="/img/tuiles-1400.webp" alt="" width="1024" height="681" loading="lazy"></div></div>
+      <h3>Des demandes utiles</h3>
+      <p>Commune, surface, photo du problème : de quoi rappeler en sachant déjà.</p>
+    </article>
+    <article class="b b-suivi">
+      <div class="vue" aria-hidden="true"><p class="bulle d">Vous pouvez ajouter le chantier de Talence ?</p><p class="bulle g">C'est en ligne, avec vos trois photos.<span><img src="/img/couvreurs-1400.webp" alt="" loading="lazy"><img src="/img/tuiles-1400.webp" alt="" loading="lazy"><img src="/img/zinc-1400.webp" alt="" loading="lazy"></span></p></div>
+      <h3>Il reste à jour</h3>
+      <p>Avec l'entretien, vous envoyez un message, le studio s'occupe du reste.</p>
+    </article>
+  </div>
+</section>
+
+<section class="real" id="exemple">
+  <div class="tete">
+    <h2>Jugez sur pièces</h2>
+    <p class="lead">Un site complet de couvreur, à parcourir comme le ferait un client. L'entreprise est fictive, le site est vrai.</p>
+    <a class="btn clair" href="/exemple-couvreur/">Visiter le site</a>
+  </div>
+  <div class="ecrans" aria-hidden="true">
+    <div class="desk"><div class="url"><span></span><span></span><span></span><p>votre-entreprise.fr</p></div><div class="fen"><img src="/img/exemple-bureau.webp" alt="" loading="lazy"></div></div>
+    <div class="tel"><div><img src="/img/exemple-mobile.webp" alt="" loading="lazy"></div></div>
+  </div>
+  <a class="deviso" href="https://getdeviso.fr">
+    <div><h3>Deviso, conçu par le studio</h3><p>Un logiciel de gestion complet pour indépendants et petites entreprises, développé par SafeTone Studio. Vos devis, vos factures : nous connaissons déjà le métier.</p><span class="lien">Voir getdeviso.fr</span></div>
+    <img src="/img/deviso.webp" width="1400" height="875" alt="Page d'accueil de Deviso" loading="lazy">
+  </a>
+</section>
+
+<section class="etapes" id="methode">
+  <div class="colle">
+    <div class="textes">
+      <h2>De votre nom à votre site</h2>
+      <ol>
+        <li class="on"><h3>Votre maquette</h3><p>Un nom, un métier, une ville. Vous recevez votre page d'accueil, gratuitement et sans engagement.</p></li>
+        <li><h3>Votre accord</h3><p>Elle vous plaît ? Un devis au prix affiché, une date de livraison, la moitié à la commande.</p></li>
+        <li><h3>Vos contenus</h3><p>Vos photos et vos informations prennent place. Deux séries de corrections sont comprises.</p></li>
+        <li><h3>En ligne</h3><p>Le solde réglé, le site ouvre sous un nom de domaine qui vous appartient.</p></li>
+      </ol>
+    </div>
+    <div class="atelier" data-pas="0" aria-hidden="true">
+      <div class="url"><span></span><span></span><span></span><p><em>maquette</em><strong>votre-entreprise.fr</strong></p></div>
+      <div class="plan-page">
+        <div class="z z1"><b>Toitures Lagrave</b><i></i><i></i><i></i></div>
+        <div class="z z2"><img src="/img/couvreurs-1400.webp" alt="" width="1400" height="936" loading="lazy"><p>Votre couvreur<br>à Bordeaux</p></div>
+        <div class="z z3"><img src="/img/tuiles-1400.webp" alt="" width="1024" height="681" loading="lazy"></div>
+        <div class="z z4"><img src="/img/zinc-1400.webp" alt="" width="1400" height="771" loading="lazy"></div>
+        <div class="z z5"><b>Demander un devis</b></div>
+      </div>
+      <div class="pop p-devis"><small>Devis, formule Vitrine</small><b>750 €</b><p>À la commande <span>375 €</span></p><p>À la mise en ligne <span>375 €</span></p><i>Accepter</i></div>
+      <div class="pop p-note">« On peut mettre la photo du chantier de Pessac ? »</div>
+      <div class="pop p-ligne">Votre site est en ligne</div>
+    </div>
+  </div>
+</section>
+
+<section class="tarifs" id="tarifs">
+  <div class="tete">
+    <h2>Trois formules, un prix fixe</h2>
+    <p class="lead">Textes, design, version téléphone et mise en ligne compris. TVA non applicable, article 293 B du CGI.</p>
+  </div>
+  <div class="plans" role="radiogroup" aria-label="Choisir une formule">
+    <label class="plan"><input type="radio" name="formule" value="450" data-n="Essentiel"><h3>Essentiel</h3><p class="prix">450 €</p><p>Une page claire : votre métier, votre zone, vos photos, votre numéro.</p><ul><li>1 page</li><li>Bouton d'appel</li><li>Formulaire de contact</li></ul></label>
+    <label class="plan"><input type="radio" name="formule" value="750" data-n="Vitrine" checked><h3>Vitrine</h3><p class="prix">750 €</p><p>Le site complet d'un artisan, avec une place pour chaque type de travaux.</p><ul><li>3 à 5 pages</li><li>Textes rédigés avec vous</li><li>Bases du référencement local</li><li>Demande de devis</li></ul></label>
+    <label class="plan"><input type="radio" name="formule" value="1200" data-n="Complet"><h3>Complet</h3><p class="prix">1 200 €</p><p>Pour montrer vos chantiers et recevoir des demandes détaillées.</p><ul><li>Jusqu'à 8 pages</li><li>Galerie de réalisations</li><li>Devis détaillé ou prise de rendez-vous</li></ul></label>
+  </div>
+  <div class="calcul">
+    <div class="opt"><div><b>Pages supplémentaires</b><span>80 € l'une</span></div><div class="pas"><button type="button" data-d="-1" aria-label="Retirer une page">−</button><output id="pages">0</output><button type="button" data-d="1" aria-label="Ajouter une page">+</button></div></div>
+    <label class="opt"><div><b>Entretien</b><span>Hébergement, sauvegardes, 30 min de modifications par mois</span></div><input id="entretien" type="checkbox" role="switch"></label>
+    <div class="total" aria-live="polite"><p><b id="total">750 €</b><span id="mensuel">sans abonnement</span></p><a class="btn" href="#contact">Demander cette formule</a></div>
+  </div>
+</section>
+
+<section class="faq" id="questions">
+  <h2>Questions fréquentes</h2>
+  <div>
+    <details name="q" open><summary>Et si la maquette ne me plaît pas ?</summary><p>Vous le dites, ou vous ne répondez pas. Vous ne devez rien.</p></details>
+    <details name="q"><summary>Que faut-il fournir ?</summary><p>Vos coordonnées, la liste de vos travaux et quelques photos de chantier, même prises au téléphone. Le studio rédige les textes.</p></details>
+    <details name="q"><summary>Le site m'appartient-il ?</summary><p>Oui. Le nom de domaine est enregistré à votre nom et le site est à vous une fois payé.</p></details>
+    <details name="q"><summary>L'entretien est-il obligatoire ?</summary><p>Non. Sans entretien, vous recevez les fichiers du site et choisissez votre hébergement. Une modification ponctuelle coûte 40 € de l'heure.</p></details>
+    <details name="q"><summary>Serai-je premier sur Google ?</summary><p>Personne ne peut le garantir. Le site est préparé pour les recherches locales, et relié à votre fiche Google si vous en avez une.</p></details>
+    <details name="q"><summary>Une page Facebook ne suffit-elle pas ?</summary><p>Elle aide. Un site montre en plus vos travaux, votre zone et vos coordonnées à ceux qui cherchent un artisan sans vous connaître.</p></details>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <canvas class="briques" aria-hidden="true"></canvas>
+  <div class="contact-in">
+    <div class="ct">
+      <h2>Votre maquette, gratuitement</h2>
+      <p class="lead">Trois réponses suffisent. Le bouton prépare l'e‑mail, il ne reste qu'à l'envoyer.</p>
+      <p class="mail"><a href="mailto:contact@safetonestudio.com">contact@safetonestudio.com</a><button class="copy" type="button">Copier</button></p>
+    </div>
+    <form id="demande" novalidate>
+      <label for="c-nom">Entreprise</label><input id="c-nom" name="nom" type="text" autocomplete="organization" required>
+      <div class="duo"><div><label for="c-metier">Métier</label><input id="c-metier" name="metier" type="text" required></div><div><label for="c-ville">Ville</label><input id="c-ville" name="ville" type="text" autocomplete="address-level2" required></div></div>
+      <label for="c-mot">Site actuel ou précision, si besoin</label><textarea id="c-mot" name="mot" rows="3"></textarea>
+      <p class="err" role="alert" hidden>Indiquez l'entreprise, le métier et la ville.</p>
+      <button class="btn" type="submit">Préparer mon e-mail</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="nom-geant" aria-hidden="true">SafeTone Studio</p>
+  <div class="pied"><p>Sites internet pour artisans du bâtiment.<br>Léognan, Gironde. Partout en France, à distance.</p><p><a href="/exemple-couvreur/">Site d'exemple</a><a href="/mentions-legales/">Mentions légales</a></p><p class="cred">Photos du domaine public (CC0) : Nicoleon, Igor Ovsyannykov, Wilfredo Rodríguez, Rucksack Magazine, rawpixel, Wikimedia Commons.</p></div>
+</footer>
+<script src="/lumiere.js" defer></script>
+<script src="/app.js" defer></script>
+</body>
+</html>

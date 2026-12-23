@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toitures Lagrave, couvreur à Bordeaux (site d'exemple)</title>
+<meta name="description" content="Site d'exemple d'une entreprise de couverture fictive, réalisé par SafeTone Studio.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="couvreur.css">
+</head>
+<body>
+<p class="avis">Site d'exemple, entreprise fictive. <a href="/#contact">Recevoir le vôtre</a></p>
+<header>
+  <a class="nom" href="#haut">Toitures Lagrave</a>
+  <nav aria-label="Navigation"><a href="#travaux">Travaux</a><a href="#zone">Zone</a><a href="#devis">Devis</a></nav>
+  <a class="tel" href="tel:+33536491240">05 36 49 12 40</a>
+</header>
+<main id="haut">
+  <section class="tete">
+    <img src="/img/couvreurs-1920.webp" width="1920" height="1284" alt="Deux couvreurs au travail sur le faîte d'un toit">
+    <div class="tete-texte">
+      <h1>Votre couvreur à Bordeaux</h1>
+      <p>Fuites, tuiles cassées, gouttières ou toiture complète : nous venons voir, puis nous chiffrons.</p>
+      <p class="actions"><a class="b plein" href="#devis">Demander un devis</a><a class="b" href="tel:+33536491240">Appeler</a></p>
+    </div>
+  </section>
+
+  <section class="fuite">
+    <h2>Une fuite en ce moment ?</h2>
+    <p>Placez un récipient, coupez l'électricité de la pièce touchée, puis appelez-nous. Nous protégeons le toit d'abord, la réparation vient ensuite.</p>
+    <a class="b plein" href="tel:+33536491240">05 36 49 12 40</a>
+  </section>
+
+  <section class="travaux" id="travaux">
+    <div>
+      <h2>Ce que nous faisons</h2>
+      <ul>
+        <li><b>Recherche et réparation de fuites</b><span>Tuiles, solins, cheminées, fenêtres de toit.</span></li>
+        <li><b>Réfection de toiture</b><span>Dépose, charpente contrôlée, tuiles neuves ou de réemploi.</span></li>
+        <li><b>Zinguerie et gouttières</b><span>Remplacement, soudure, descentes d'eau.</span></li>
+        <li><b>Isolation par le toit</b><span>Pendant une réfection, sans perdre de surface.</span></li>
+        <li><b>Nettoyage et démoussage</b><span>Brossage doux, jamais de haute pression.</span></li>
+      </ul>
+    </div>
+    <img src="/img/tuiles-1400.webp" width="1024" height="681" alt="Tuiles canal anciennes, posées en rangs" loading="lazy">
+  </section>
+
+  <section class="etapes">
+    <h2>Comment ça se passe</h2>
+    <ol>
+      <li><b>Nous montons voir</b><span>Une visite, des photos de votre toit, et des mots simples.</span></li>
+      <li><b>Vous recevez un devis</b><span>Détaillé poste par poste, avec une date de début.</span></li>
+      <li><b>Nous réparons</b><span>Chantier protégé, terrain nettoyé en partant.</span></li>
+    </ol>
+  </section>
+
+  <section class="zone" id="zone">
+    <img src="/img/zinc-1400.webp" width="1400" height="771" alt="Toits de ville couverts de métal" loading="lazy">
+    <div>
+      <h2>Où nous intervenons</h2>
+      <p>Bordeaux, Mérignac, Pessac, Talence, Bègles, Villenave-d'Ornon, Gradignan, Léognan, Le Bouscat, Bruges et Cenon.</p>
+      <p>Votre commune n'est pas dans la liste ? Appelez, nous vous dirons franchement si nous pouvons venir.</p>
+    </div>
+  </section>
+
+  <section class="devis" id="devis">
+    <div>
+      <h2>Demandez votre devis</h2>
+      <p>Décrivez le problème en deux lignes. Une photo prise depuis le jardin aide beaucoup.</p>
+      <p><strong>05 36 49 12 40</strong><br>Du lundi au vendredi, de 8 h à 18 h</p>
+    </div>
+    <form>
+      <label for="n">Votre nom</label><input id="n" autocomplete="name">
+      <label for="t">Votre téléphone</label><input id="t" type="tel" autocomplete="tel">
+      <label for="v">Commune</label><input id="v" autocomplete="address-level2">
+      <label for="d">Votre toit, en deux lignes</label><textarea id="d" rows="3"></textarea>
+      <button class="b plein" type="submit">Envoyer ma demande</button>
+      <p class="retour" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer><p>Toitures Lagrave, couvreur à Bordeaux</p><p>Site d'exemple réalisé par <a href="/">SafeTone Studio</a></p></footer>
+<div class="appel"><a class="b plein" href="tel:+33536491240">Appeler</a><a class="b" href="#devis">Devis</a></div>
+<script>
+document.querySelector("form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  e.target.querySelector(".retour").textContent = "Ceci est une démonstration : rien n'a été envoyé.";
+});
+</script>
+</body>
+</html>
