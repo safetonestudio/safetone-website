@@ -48,8 +48,9 @@ h1{font-size:var(--xl);line-height:.96;letter-spacing:-.05em}
 .champs input::placeholder{color:#7b8290;opacity:1;font-weight:400}
 .champs .btn{height:56px}
 fieldset{border:0;padding:0;margin-top:16px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
-fieldset label{cursor:pointer}fieldset input{position:absolute;opacity:0}
+fieldset label{cursor:pointer}fieldset label input{position:absolute;opacity:0}
 fieldset label span{display:block;padding:9px 16px;border-radius:10px;background:rgba(8,9,11,.5);color:#fff;font-size:1rem;font-weight:500;transition:background .25s,color .25s}
+#libre{flex:1 1 100%;max-width:420px;margin-top:6px;padding:12px 16px;border:0;border-radius:10px;background:#fff;color:#0b0d11;font:inherit;font-size:1rem}#libre[hidden]{display:none}#libre::placeholder{color:#5d6470}#libre:focus-visible{outline:3px solid #fff;outline-offset:2px}
 fieldset label:hover span{background:rgba(8,9,11,.8)}
 fieldset input:checked+span{background:#fff;color:#0b0d11}
 fieldset input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
@@ -61,7 +62,7 @@ fieldset input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
 .c-photo{--z:46px;left:1.4%;right:1.4%;top:11.5%;bottom:2.4%;border-radius:12px;overflow:hidden;background:#cfd6df}
 .c-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.07);transition:opacity .9s,transform 2.4s var(--ease)}
 .c-photo img.on{opacity:1;transform:none}
-.c-photo img[data-m=couvreur]{object-position:50% 24%}.c-photo img[data-m=macon]{object-position:50% 14%}
+.c-photo img[data-m=paysagiste]{object-position:50% 60%}.c-photo img[data-m=autre]{object-position:50% 45%}.c-photo img[data-m=couvreur]{object-position:50% 24%}.c-photo img[data-m=macon]{object-position:50% 14%}
 .c-nav{--z:110px;left:0;right:0;top:0;height:11.5%;display:flex;align-items:center;gap:26px;padding:0 1.6% 0 2.4%;font-size:clamp(12px,1.25vw,16px);background:#fff;border-radius:18px 18px 0 0}
 .c-nav b{font-size:1.3em;font-weight:700;letter-spacing:-.035em;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .c-nav em{background:var(--teinte,#8c2f1f);color:#fff;font-weight:600;padding:.6em 1em;border-radius:9px;white-space:nowrap;transition:background .6s}

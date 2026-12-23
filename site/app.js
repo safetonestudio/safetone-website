@@ -5,15 +5,19 @@ const borne = (x) => Math.min(1, Math.max(0, x));
 const euros = (n) => `${n.toLocaleString("fr-FR")}\u00a0€`;
 
 const METIERS = {
-  couvreur: { nom: "Toitures Lagrave", ville: "Bordeaux", libelle: "Couvreur", titre: "Votre toit, réparé avant la prochaine pluie", teinte: "#8c2f1f", liste: ["Réparation de fuites", "Réfection de toiture", "Zinguerie et gouttières"] },
-  macon: { nom: "Maçonnerie Ferrand", ville: "Libourne", libelle: "Maçon", titre: "Vos murs, montés droit et pour longtemps", teinte: "#1f4468", liste: ["Extension de maison", "Murs et clôtures", "Dalles et terrasses"] },
-  metallier: { nom: "Atelier Vasseur", ville: "Arcachon", libelle: "Métallier", titre: "Portails et escaliers faits sur mesure", teinte: "#22262d", liste: ["Portails, garde-corps", "Escaliers en acier", "Verrières d'atelier"] },
-  renovation: { nom: "Rénovation Castan", ville: "Mérignac", libelle: "Rénovation", titre: "Votre intérieur refait, un seul interlocuteur", teinte: "#96420a", liste: ["Cuisine, salle de bains", "Cloisons et isolation", "Sols et peinture"] },
+  couvreur: { nom: "Toitures Lagrave", ville: "Bordeaux", libelle: "Couvreur", titre: "Votre toit, réparé avant la prochaine pluie", teinte: "#8c2f1f", bloc: "Nos travaux", liste: ["Réparation de fuites", "Réfection de toiture", "Zinguerie et gouttières"] },
+  menuisier: { nom: "Atelier Delmas", ville: "Pessac", libelle: "Menuisier", titre: "Le bois, taillé pour votre maison", teinte: "#6b4226", bloc: "Nos ouvrages", liste: ["Escaliers", "Cuisines, bibliothèques", "Portes et fenêtres"] },
+  traiteur: { nom: "Maison Cazenave", ville: "Libourne", libelle: "Traiteur", titre: "Vos invités en parleront encore demain", teinte: "#6d1f3a", bloc: "Nos prestations", liste: ["Mariages", "Cocktails d'entreprise", "Repas de famille"] },
+  macon: { nom: "Maçonnerie Ferrand", ville: "Libourne", libelle: "Maçon", titre: "Vos murs, montés droit et pour longtemps", teinte: "#1f4468", bloc: "Nos travaux", liste: ["Extension de maison", "Murs et clôtures", "Dalles et terrasses"] },
+  paysagiste: { nom: "Jardins Peyrat", ville: "Mérignac", libelle: "Paysagiste", titre: "Un jardin où l'on a envie de rester", teinte: "#24523a", bloc: "Nos jardins", liste: ["Création de jardins", "Terrasses et allées", "Taille et entretien"] },
+  metallier: { nom: "Atelier Vasseur", ville: "Arcachon", libelle: "Métallier", titre: "Portails et escaliers faits sur mesure", teinte: "#22262d", bloc: "Nos ouvrages", liste: ["Portails, garde-corps", "Escaliers en acier", "Verrières d'atelier"] },
+  autre: { nom: "Votre entreprise", ville: "Bordeaux", libelle: "Votre métier", titre: "Votre savoir-faire, clair dès le premier regard", teinte: "#2b3a67", bloc: "Sur votre site", liste: ["Vos services", "Vos réalisations", "Vos coordonnées"] },
 };
+const TOUR = Object.keys(METIERS).filter((c) => c !== "autre");
 
 const essai = $("#essai"), maq = $(".maq");
 if (essai) {
-  const nom = $("#nom"), ville = $("#ville"), pause = $(".pause");
+  const nom = $("#nom"), ville = $("#ville"), libre = $("#libre"), pause = $(".pause");
   let courant = "couvreur", minuteur = null;
   const ecrire = (cible, texte) => {
     const el = $(cible, maq);
@@ -32,7 +36,9 @@ if (essai) {
     courant = cle;
     maq.style.setProperty("--teinte", m.teinte);
     ecrire("[data-titre]", m.titre);
-    $("[data-metier]", maq).textContent = m.libelle;
+    libre.hidden = cle !== "autre";
+    $("[data-metier]", maq).textContent = (cle === "autre" && libre.value.trim()) || m.libelle;
+    $("[data-bloc]", maq).textContent = m.bloc;
     $$(".c-carte li", maq).forEach((li, i) => (li.textContent = m.liste[i]));
     $(`#essai [value=${cle}]`).checked = true;
     nom.placeholder = m.nom; ville.placeholder = m.ville;
@@ -42,7 +48,7 @@ if (essai) {
   const arreter = () => { clearInterval(minuteur); minuteur = null; pause.hidden = true; };
   const suivant = () => {
     if (document.hidden || scrollY > innerHeight * 1.4) return;
-    const cles = Object.keys(METIERS), cle = cles[(cles.indexOf(courant) + 1) % cles.length];
+    const cle = TOUR[(TOUR.indexOf(courant) + 1) % TOUR.length];
     const img = $(`.c-photo [data-m=${cle}]`, maq);
     img.loading = "eager";
     if (img.complete && img.naturalWidth) montrer(cle);
@@ -52,13 +58,14 @@ if (essai) {
   essai.addEventListener("focusin", arreter);
   essai.addEventListener("pointerdown", arreter);
   essai.addEventListener("input", () => montrer(new FormData(essai).get("metier")));
+  $("#essai [value=autre]").addEventListener("click", () => libre.focus());
   essai.addEventListener("submit", (e) => {
     e.preventDefault();
     if (nom.value.trim()) $("#c-nom").value = nom.value.trim();
     if (ville.value.trim()) $("#c-ville").value = ville.value.trim();
-    $("#c-metier").value = METIERS[courant].libelle;
+    $("#c-metier").value = courant === "autre" ? libre.value.trim() : METIERS[courant].libelle;
     $("#contact").scrollIntoView();
-    $(!nom.value.trim() ? "#c-nom" : !ville.value.trim() ? "#c-ville" : "#c-mot").focus({ preventScroll: true });
+    $(!nom.value.trim() ? "#c-nom" : !$("#c-metier").value ? "#c-metier" : !ville.value.trim() ? "#c-ville" : "#c-mot").focus({ preventScroll: true });
   });
 }
 

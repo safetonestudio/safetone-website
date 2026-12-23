@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SafeTone Studio, sites internet à prix fixe pour artisans</title>
-<meta name="description" content="Sites internet pour artisans du bâtiment, de 450 à 1 200 €. La maquette de votre page d'accueil est gratuite : vous voyez votre site avant de payer.">
+<title>SafeTone Studio, sites internet à prix fixe pour tous les métiers</title>
+<meta name="description" content="Sites internet pour indépendants et petites entreprises, tous métiers, de 450 à 1 200 €. La maquette de votre page d'accueil est gratuite : vous voyez votre site avant de payer.">
 <link rel="canonical" href="https://safetonestudio.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Voyez votre site avant de payer">
-<meta property="og:description" content="Sites internet à prix fixe pour artisans du bâtiment. La maquette est gratuite.">
+<meta property="og:description" content="Sites internet à prix fixe pour indépendants et petites entreprises, tous métiers. La maquette est gratuite.">
 <meta property="og:url" content="https://safetonestudio.com/">
-<meta property="og:image" content="https://safetonestudio.com/img/partage.jpg">
+<meta property="og:image" content="https://safetonestudio.com/img/partage.jpg?v=2">
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#08090b">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=2">
+<link rel="stylesheet" href="/style.css?v=3">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -37,7 +37,7 @@
   <canvas class="lueur" aria-hidden="true"></canvas>
   <div class="hero-in">
     <h1><span class="l"><span>Voyez votre site</span></span> <span class="l"><span>avant de payer</span></span></h1>
-    <p class="lead">SafeTone Studio crée des sites internet à prix fixe pour les artisans du bâtiment. Tapez votre nom, le site prend forme.</p>
+    <p class="lead">SafeTone Studio crée votre site internet à prix fixe, quel que soit votre métier. Tapez votre nom, le site prend forme.</p>
     <form class="essai" id="essai">
       <div class="champs">
         <label><span>Entreprise</span><input id="nom" name="nom" type="text" maxlength="26" autocomplete="organization" placeholder="Toitures Lagrave"></label>
@@ -46,25 +46,32 @@
       </div>
       <fieldset>
         <legend class="vh">Votre métier</legend>
-        <label><input type="radio" name="metier" value="couvreur" checked><span>Couvreur</span></label>
+        <label><input type="radio" name="metier" value="menuisier"><span>Menuisier</span></label>
         <label><input type="radio" name="metier" value="macon"><span>Maçon</span></label>
+        <label><input type="radio" name="metier" value="paysagiste"><span>Paysagiste</span></label>
+        <label><input type="radio" name="metier" value="traiteur"><span>Traiteur</span></label>
         <label><input type="radio" name="metier" value="metallier"><span>Métallier</span></label>
-        <label><input type="radio" name="metier" value="renovation"><span>Rénovation</span></label>
+        <label><input type="radio" name="metier" value="couvreur" checked><span>Couvreur</span></label>
+        <label><input type="radio" name="metier" value="autre"><span>Autre métier</span></label>
+        <input id="libre" name="libre" type="text" maxlength="24" aria-label="Votre métier" placeholder="Votre métier : fleuriste, coach, garagiste" hidden>
       </fieldset>
     </form>
   </div>
-  <div class="scene" role="group" aria-label="Aperçu d'un site d'artisan">
+  <div class="scene" role="group" aria-label="Aperçu de votre futur site">
     <div class="maq" data-ui>
       <div class="c c-fond"></div>
       <div class="c c-photo">
         <img class="on" data-m="couvreur" src="/img/couvreurs-1920.webp" width="1920" height="1284" alt="Deux couvreurs au travail sur le faîte d'un toit" fetchpriority="high">
         <img data-m="macon" src="/img/macon-1400.webp" width="1400" height="1140" alt="Un maçon monte un mur de briques" loading="lazy">
         <img data-m="metallier" src="/img/metal-1400.webp" width="1400" height="2100" alt="Un soudeur casqué au travail" loading="lazy">
-        <img data-m="renovation" src="/img/outils-1400.webp" width="1400" height="1090" alt="Outils de chantier rangés à plat" loading="lazy">
+        <img data-m="menuisier" src="/img/menuisier-1400.webp" width="1400" height="935" alt="Un menuisier ponce une planche dans son atelier" loading="lazy">
+        <img data-m="traiteur" src="/img/traiteur-1400.webp" width="1400" height="933" alt="Une assiette dressée est servie à table" loading="lazy">
+        <img data-m="paysagiste" src="/img/paysagiste-1400.webp" width="1400" height="933" alt="Une allée de jardin bordée de massifs fleuris" loading="lazy">
+        <img data-m="autre" src="/img/autre-1400.webp" width="1400" height="2100" alt="Des ampoules éclairent la vitrine d'un commerce" loading="lazy">
       </div>
-      <div class="c c-nav"><b data-nom>Toitures Lagrave</b><i>Travaux</i><i>Réalisations</i><i>Contact</i><em>05 36 49 12 40</em></div>
+      <div class="c c-nav"><b data-nom>Toitures Lagrave</b><i>Services</i><i>Réalisations</i><i>Contact</i><em>05 36 49 12 40</em></div>
       <div class="c c-titre"><p data-titre>Votre toit, réparé avant la prochaine pluie</p><p class="s"><span data-metier>Couvreur</span> à <span data-ville>Bordeaux</span> et alentour</p><span class="cta">Demander un devis</span></div>
-      <div class="c c-carte"><b>Nos travaux</b><ul><li>Réparation de fuites</li><li>Réfection de toiture</li><li>Zinguerie et gouttières</li></ul></div>
+      <div class="c c-carte"><b data-bloc>Nos travaux</b><ul><li>Réparation de fuites</li><li>Réfection de toiture</li><li>Zinguerie et gouttières</li></ul></div>
       <div class="c c-appel"><span></span><p><b>Appel d'un client</b>depuis votre site</p></div>
     </div>
   </div>
@@ -73,28 +80,28 @@
 
 <section class="atouts" id="atouts">
   <div class="tete">
-    <h2>Un site qui travaille pendant vos chantiers</h2>
+    <h2>Un site qui travaille pour vous</h2>
     <p class="lead">Un client vous cherche, vous trouve, vous appelle. Chaque page est pensée pour ce trajet, et rien d'autre.</p>
   </div>
   <div class="bento">
     <article class="b b-recherche">
       <div class="vue" aria-hidden="true">
-        <div class="rech"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13Zm5 11.5 4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span data-frappe>couvreur fuite toiture pessac</span></div>
-        <div class="res"><small>votre-entreprise.fr</small><b>Réparation de fuite à Pessac, Toitures Lagrave</b><p>Couvreur à Bordeaux et Pessac. Recherche de fuite, tuiles, zinguerie. Devis détaillé.</p></div>
+        <div class="rech"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13Zm5 11.5 4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span data-frappe>escalier sur mesure pessac</span></div>
+        <div class="res"><small>votre-entreprise.fr</small><b>Escaliers sur mesure à Pessac, Atelier Delmas</b><p>Menuisier à Bordeaux et Pessac. Escaliers, bibliothèques, cuisines. Devis détaillé.</p></div>
         <div class="res f"><i></i><i></i><i></i></div>
       </div>
       <h3>Écrit pour être trouvé</h3>
-      <p>Vos travaux, vos communes, les mots de vos clients. Google comprend ce que vous faites et où.</p>
+      <p>Vos services, vos communes, les mots de vos clients. Google comprend ce que vous faites et où.</p>
     </article>
     <article class="b b-appel">
-      <div class="vue" aria-hidden="true"><div class="tel2"><small>Appel entrant</small><b>Mme Garnier</b><p>Fuite près de la cheminée</p><div><i class="non"></i><i class="oui"></i></div></div></div>
+      <div class="vue" aria-hidden="true"><div class="tel2"><small>Appel entrant</small><b>Mme Garnier</b><p>Mariage en juin, 80 personnes</p><div><i class="non"></i><i class="oui"></i></div></div></div>
       <h3>Un geste pour vous appeler</h3>
       <p>Le numéro reste sous le pouce, sur toutes les pages.</p>
     </article>
     <article class="b b-devis">
       <div class="vue" aria-hidden="true"><div class="msg m1"><b>Nouvelle demande de devis</b><p>Réfection, 90 m², Talence</p></div><div class="msg m2"><b>Photo jointe</b><img src="/img/tuiles-1400.webp" alt="" width="1024" height="681" loading="lazy"></div></div>
       <h3>Des demandes utiles</h3>
-      <p>Commune, surface, photo du problème : de quoi rappeler en sachant déjà.</p>
+      <p>Lieu, date, photo du projet : de quoi rappeler en sachant déjà.</p>
     </article>
     <article class="b b-suivi">
       <div class="vue" aria-hidden="true"><p class="bulle d">Vous pouvez ajouter le chantier de Talence ?</p><p class="bulle g">C'est en ligne, avec vos trois photos.<span><img src="/img/couvreurs-1400.webp" alt="" loading="lazy"><img src="/img/tuiles-1400.webp" alt="" loading="lazy"><img src="/img/zinc-1400.webp" alt="" loading="lazy"></span></p></div>
@@ -107,7 +114,7 @@
 <section class="real" id="exemple">
   <div class="tete">
     <h2>Jugez sur pièces</h2>
-    <p class="lead">Un site complet de couvreur, à parcourir comme le ferait un client. L'entreprise est fictive, le site est vrai.</p>
+    <p class="lead">Un site complet, à parcourir comme le ferait un client. Celui-ci est pour un couvreur, le vôtre sera dessiné pour votre métier. L'entreprise est fictive, le site est vrai.</p>
     <a class="btn clair" href="/exemple-couvreur/">Visiter le site</a>
   </div>
   <div class="ecrans" aria-hidden="true">
@@ -115,7 +122,7 @@
     <div class="tel"><div><img src="/img/exemple-mobile.webp?v=2" alt="" loading="lazy"></div></div>
   </div>
   <a class="deviso" href="https://getdeviso.fr">
-    <div><h3>Deviso, conçu par le studio</h3><p>Un logiciel de gestion complet pour indépendants et petites entreprises, développé par SafeTone Studio. Vos devis, vos factures : nous connaissons déjà le métier.</p><span class="lien">Voir getdeviso.fr</span></div>
+    <div><h3>Deviso, conçu par le studio</h3><p>Un logiciel de gestion complet pour indépendants et petites entreprises, développé par SafeTone Studio. Devis, factures, suivi des paiements : le studio connaît le quotidien d'une petite entreprise.</p><span class="lien">Voir getdeviso.fr</span></div>
     <img src="/img/deviso.webp" width="1400" height="875" alt="Page d'accueil de Deviso" loading="lazy">
   </a>
 </section>
@@ -154,8 +161,8 @@
   </div>
   <div class="plans" role="radiogroup" aria-label="Choisir une formule">
     <label class="plan"><input type="radio" name="formule" value="450" data-n="Essentiel"><h3>Essentiel</h3><p class="prix">450 €</p><p>Une page claire : votre métier, votre zone, vos photos, votre numéro.</p><ul><li>1 page</li><li>Bouton d'appel</li><li>Formulaire de contact</li></ul></label>
-    <label class="plan"><input type="radio" name="formule" value="750" data-n="Vitrine" checked><h3>Vitrine</h3><p class="prix">750 €</p><p>Le site complet d'un artisan, avec une place pour chaque type de travaux.</p><ul><li>3 à 5 pages</li><li>Textes rédigés avec vous</li><li>Bases du référencement local</li><li>Demande de devis</li></ul></label>
-    <label class="plan"><input type="radio" name="formule" value="1200" data-n="Complet"><h3>Complet</h3><p class="prix">1 200 €</p><p>Pour montrer vos chantiers et recevoir des demandes détaillées.</p><ul><li>Jusqu'à 8 pages</li><li>Galerie de réalisations</li><li>Devis détaillé ou prise de rendez-vous</li></ul></label>
+    <label class="plan"><input type="radio" name="formule" value="750" data-n="Vitrine" checked><h3>Vitrine</h3><p class="prix">750 €</p><p>Le site complet d'une petite entreprise, avec une place pour chacun de vos services.</p><ul><li>3 à 5 pages</li><li>Textes rédigés avec vous</li><li>Bases du référencement local</li><li>Demande de devis</li></ul></label>
+    <label class="plan"><input type="radio" name="formule" value="1200" data-n="Complet"><h3>Complet</h3><p class="prix">1 200 €</p><p>Pour montrer vos réalisations et recevoir des demandes détaillées.</p><ul><li>Jusqu'à 8 pages</li><li>Galerie de réalisations</li><li>Devis détaillé ou prise de rendez-vous</li></ul></label>
   </div>
   <div class="calcul">
     <div class="opt"><div><b>Pages supplémentaires</b><span>80 € l'une</span></div><div class="pas"><button type="button" data-d="-1" aria-label="Retirer une page">−</button><output id="pages">0</output><button type="button" data-d="1" aria-label="Ajouter une page">+</button></div></div>
@@ -168,11 +175,12 @@
   <h2>Questions fréquentes</h2>
   <div>
     <details name="q" open><summary>Et si la maquette ne me plaît pas ?</summary><p>Vous le dites, ou vous ne répondez pas. Vous ne devez rien.</p></details>
-    <details name="q"><summary>Que faut-il fournir ?</summary><p>Vos coordonnées, la liste de vos travaux et quelques photos de chantier, même prises au téléphone. Le studio rédige les textes.</p></details>
+    <details name="q"><summary>Travaillez-vous avec tous les métiers ?</summary><p>Oui. Artisans, commerçants, traiteurs, photographes, hébergements, professions libérales, associations. Les métiers montrés ici ne sont que des exemples.</p></details>
+    <details name="q"><summary>Que faut-il fournir ?</summary><p>Vos coordonnées, la liste de vos services et quelques photos, même prises au téléphone. Le studio rédige les textes.</p></details>
     <details name="q"><summary>Le site m'appartient-il ?</summary><p>Oui. Le nom de domaine est enregistré à votre nom et le site est à vous une fois payé.</p></details>
     <details name="q"><summary>L'entretien est-il obligatoire ?</summary><p>Non. Sans entretien, vous recevez les fichiers du site et choisissez votre hébergement. Une modification ponctuelle coûte 40 € de l'heure.</p></details>
     <details name="q"><summary>Serai-je premier sur Google ?</summary><p>Personne ne peut le garantir. Le site est préparé pour les recherches locales, et relié à votre fiche Google si vous en avez une.</p></details>
-    <details name="q"><summary>Une page Facebook ne suffit-elle pas ?</summary><p>Elle aide. Un site montre en plus vos travaux, votre zone et vos coordonnées à ceux qui cherchent un artisan sans vous connaître.</p></details>
+    <details name="q"><summary>Une page Facebook ne suffit-elle pas ?</summary><p>Elle aide. Un site présente en plus vos services, votre zone et vos coordonnées à ceux qui cherchent un professionnel sans vous connaître.</p></details>
   </div>
 </section>
 
@@ -201,9 +209,9 @@
 
 <footer>
   <p class="nom-geant" aria-hidden="true">SafeTone Studio</p>
-  <div class="pied"><p>Sites internet pour artisans du bâtiment.<br>Léognan, Gironde. Partout en France, à distance.</p><p><a href="/exemple-couvreur/">Site d'exemple</a><a href="/mentions-legales/">Mentions légales</a></p><p class="cred">Photos du domaine public (CC0) : Nicoleon, Igor Ovsyannykov, Wilfredo Rodríguez, Rucksack Magazine, rawpixel, Wikimedia Commons.</p></div>
+  <div class="pied"><p>Sites internet pour indépendants et petites entreprises, tous métiers.<br>Léognan, Gironde. Partout en France, à distance.</p><p><a href="/exemple-couvreur/">Site d'exemple</a><a href="/mentions-legales/">Mentions légales</a></p><p class="cred">Photos du domaine public (CC0) : Ian Schneider, Jay Wennington, Joshua Ness, Tomas Jasovsky, Nicoleon, Igor Ovsyannykov, Wilfredo Rodríguez, Rucksack Magazine, rawpixel, Wikimedia Commons.</p></div>
 </footer>
 <script src="/lumiere.js?v=2" defer></script>
-<script src="/app.js?v=3" defer></script>
+<script src="/app.js?v=4" defer></script>
 </body>
 </html>
