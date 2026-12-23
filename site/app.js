@@ -93,11 +93,11 @@ demande?.addEventListener("submit", async (e) => {
   const sujet = `Maquette pour ${d.nom}`;
   const champs = { Entreprise: d.nom, "Métier": d.metier, Ville: d.ville, "E-mail": d.mail, "Téléphone": d.tel || "non indiqué", Formule: formule || "non précisée", Message: d.mot || "aucun" };
   try {
-    const r = await fetch("https://formsubmit.co/ajax/contact@safetonestudio.com", {
+    const r = await fetch("https://api.web3forms.com/submit", {
       method: "POST",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({ ...champs, _subject: sujet, _replyto: d.mail, _template: "table", _honey: d._honey }),
-      signal: AbortSignal.timeout(20000),
+      body: JSON.stringify({ access_key: "30e150b8-e621-4d24-943f-6ae6d2acdfee", subject: sujet, from_name: "Site SafeTone Studio", replyto: d.mail, ...(d._honey && { botcheck: true }), ...champs }),
+      signal: AbortSignal.timeout(15000),
     });
     const rep = await r.json();
     if (!r.ok || String(rep.success) !== "true") throw new Error(rep.message);
