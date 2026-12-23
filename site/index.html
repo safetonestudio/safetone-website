@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#08090b">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -181,16 +181,20 @@
   <div class="contact-in">
     <div class="ct">
       <h2>Votre maquette, gratuitement</h2>
-      <p class="lead">Trois réponses suffisent. Le bouton prépare l'e‑mail, il ne reste qu'à l'envoyer.</p>
+      <p class="lead">Quatre réponses suffisent. Le studio vous répond par e‑mail.</p>
       <p class="mail"><a href="mailto:contact@safetonestudio.com">contact@safetonestudio.com</a><button class="copy" type="button">Copier</button></p>
     </div>
     <form id="demande" novalidate>
       <label for="c-nom">Entreprise</label><input id="c-nom" name="nom" type="text" autocomplete="organization" required>
       <div class="duo"><div><label for="c-metier">Métier</label><input id="c-metier" name="metier" type="text" required></div><div><label for="c-ville">Ville</label><input id="c-ville" name="ville" type="text" autocomplete="address-level2" required></div></div>
-      <label for="c-mot">Site actuel ou précision, si besoin</label><textarea id="c-mot" name="mot" rows="3"></textarea>
-      <p class="err" role="alert" hidden>Indiquez l'entreprise, le métier et la ville.</p>
-      <button class="btn" type="submit">Préparer mon e-mail</button>
+      <div class="duo"><div><label for="c-mail">E-mail</label><input id="c-mail" name="mail" type="email" autocomplete="email" inputmode="email" required></div><div><label for="c-tel">Téléphone (facultatif)</label><input id="c-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" maxlength="24"></div></div>
+      <input class="miel" name="_honey" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label for="c-mot">Site actuel ou précision (facultatif)</label><textarea id="c-mot" name="mot" rows="3"></textarea>
+      <p class="err" role="alert" hidden></p>
+      <button class="btn" type="submit">Envoyer ma demande</button>
+      <p class="info">Vos réponses servent uniquement à vous répondre. <a href="/mentions-legales/">En savoir plus</a></p>
     </form>
+    <div class="merci" tabindex="-1" hidden><h3>Demande envoyée</h3><p>Merci. Le studio prépare votre maquette et vous écrit à <b></b>.</p></div>
   </div>
 </section>
 </main>
@@ -199,7 +203,7 @@
   <p class="nom-geant" aria-hidden="true">SafeTone Studio</p>
   <div class="pied"><p>Sites internet pour artisans du bâtiment.<br>Léognan, Gironde. Partout en France, à distance.</p><p><a href="/exemple-couvreur/">Site d'exemple</a><a href="/mentions-legales/">Mentions légales</a></p><p class="cred">Photos du domaine public (CC0) : Nicoleon, Igor Ovsyannykov, Wilfredo Rodríguez, Rucksack Magazine, rawpixel, Wikimedia Commons.</p></div>
 </footer>
-<script src="/lumiere.js" defer></script>
-<script src="/app.js" defer></script>
+<script src="/lumiere.js?v=2" defer></script>
+<script src="/app.js?v=2" defer></script>
 </body>
 </html>

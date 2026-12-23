@@ -235,3 +235,9 @@ footer{padding:clamp(56px,7vw,110px) var(--m) 36px;overflow:hidden}
 .contact::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,9,11,.72),rgba(8,9,11,.5) 38%,transparent 62%)}
 .contact-in{z-index:2}
 @media (max-width:1000px){.contact::before{background:rgba(8,9,11,.68)}}
+.miel{position:absolute!important;left:-9999px;width:1px!important;height:1px}
+.contact form .btn:disabled{background:#ffb093;cursor:progress;transform:none;box-shadow:none}
+.info{margin-top:14px;font-size:.9375rem;color:var(--texte);line-height:1.4}
+.merci{background:#fff;color:var(--encre);border-radius:26px;padding:clamp(28px,4vw,56px);outline:0}
+.merci h3{font-size:clamp(1.75rem,1.3rem + 1.6vw,2.625rem);letter-spacing:-.04em}.merci p{margin-top:14px;font-size:var(--lead);line-height:1.45;overflow-wrap:anywhere}
+[hidden]{display:none!important}

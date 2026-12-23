@@ -79,16 +79,43 @@ if (tarifs) {
 }
 
 const demande = $("#demande");
-demande?.addEventListener("submit", (e) => {
+demande?.addEventListener("submit", async (e) => {
   e.preventDefault();
-  const d = Object.fromEntries(new FormData(demande));
-  const manque = ["nom", "metier", "ville"].find((c) => !d[c].trim());
-  $(".err", demande).hidden = !manque;
-  if (manque) return demande.elements[manque].focus();
-  const l = ["Bonjour,", "", "Je souhaite recevoir une maquette gratuite.", "", `Entreprise : ${d.nom}`, `Métier : ${d.metier}`, `Ville : ${d.ville}`];
-  if (formule) l.push(`Formule envisagée : ${formule}`);
-  if (d.mot.trim()) l.push("", d.mot.trim());
-  location.href = `mailto:contact@safetonestudio.com?subject=${encodeURIComponent(`Maquette pour ${d.nom}`)}&body=${encodeURIComponent(l.join("\r\n"))}`;
+  const d = Object.fromEntries([...new FormData(demande)].map(([c, v]) => [c, v.trim()]));
+  const err = $(".err", demande), bouton = $("button", demande);
+  const dire = (texte) => { err.textContent = texte; err.hidden = !texte; };
+  const manque = ["nom", "metier", "ville", "mail"].find((c) => !d[c]);
+  dire(manque ? "Indiquez l'entreprise, le métier, la ville et votre e-mail." : demande.elements.mail.validity.valid ? "" : "Cette adresse e-mail semble incomplète.");
+  if (!err.hidden) return demande.elements[manque || "mail"].focus();
+  if (bouton.disabled) return;
+  bouton.disabled = true;
+  bouton.textContent = "Envoi en cours";
+  const sujet = `Maquette pour ${d.nom}`;
+  const champs = { Entreprise: d.nom, "Métier": d.metier, Ville: d.ville, "E-mail": d.mail, "Téléphone": d.tel || "non indiqué", Formule: formule || "non précisée", Message: d.mot || "aucun" };
+  try {
+    const r = await fetch("https://formsubmit.co/ajax/contact@safetonestudio.com", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({ ...champs, _subject: sujet, _replyto: d.mail, _template: "table", _honey: d._honey }),
+      signal: AbortSignal.timeout(20000),
+    });
+    const rep = await r.json();
+    if (!r.ok || String(rep.success) !== "true") throw new Error(rep.message);
+    const merci = $(".merci");
+    $("b", merci).textContent = d.mail;
+    demande.hidden = true;
+    merci.hidden = false;
+    merci.focus();
+  } catch {
+    const corps = Object.entries(champs).map(([c, v]) => `${c} : ${v}`).join("\r\n");
+    dire("L'envoi n'a pas abouti. Vos réponses sont conservées : réessayez, ou ");
+    const lien = document.createElement("a");
+    lien.href = `mailto:contact@safetonestudio.com?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
+    lien.textContent = "envoyez-les depuis votre messagerie";
+    err.append(lien, ".");
+  }
+  bouton.disabled = false;
+  bouton.textContent = "Envoyer ma demande";
 });
 $(".copy")?.addEventListener("click", async (e) => {
   try { await navigator.clipboard.writeText("contact@safetonestudio.com"); e.target.textContent = "Adresse copiée"; }
@@ -108,8 +135,8 @@ if (!calme && "IntersectionObserver" in window) {
   if (bloc) {
     const texte = frappe.textContent;
     bloc.classList.add("attente"); frappe.textContent = "";
-    new IntersectionObserver(([x], o) => {
-      if (!x.isIntersecting) return;
+    new IntersectionObserver((l, o) => {
+      if (!l.some((x) => x.isIntersecting)) return;
       o.disconnect();
       let i = 0;
       const id = setInterval(() => { frappe.textContent = texte.slice(0, ++i); if (i === texte.length) { clearInterval(id); setTimeout(() => bloc.classList.remove("attente"), 250); } }, 48);

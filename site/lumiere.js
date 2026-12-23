@@ -67,7 +67,7 @@
     const relancer = () => { if (visible && !image) image = requestAnimationFrame(dessiner); };
     taille();
     new ResizeObserver(() => { taille(); relancer(); }).observe(canvas);
-    new IntersectionObserver(([x]) => { visible = x.isIntersecting; relancer(); }).observe(canvas);
+    new IntersectionObserver((l) => { visible = l[l.length - 1].isIntersecting; relancer(); }).observe(canvas);
     document.addEventListener("visibilitychange", relancer);
     canvas.classList.add("pret");
   };
