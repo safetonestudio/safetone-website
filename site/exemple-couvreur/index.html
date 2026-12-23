@@ -6,87 +6,104 @@
 <title>Toitures Lagrave, couvreur à Bordeaux (site d'exemple)</title>
 <meta name="description" content="Site d'exemple d'une entreprise de couverture fictive, réalisé par SafeTone Studio.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="couvreur.css">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="couvreur.css?v=2">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <p class="avis">Site d'exemple, entreprise fictive. <a href="/#contact">Recevoir le vôtre</a></p>
 <header>
-  <a class="nom" href="#haut">Toitures Lagrave</a>
-  <nav aria-label="Navigation"><a href="#travaux">Travaux</a><a href="#zone">Zone</a><a href="#devis">Devis</a></nav>
+  <a class="nom" href="#haut"><svg viewBox="0 0 44 28" width="44" height="28" aria-hidden="true"><path d="M2 26 22 4l20 22h-9L22 14 11 26z" fill="currentColor"/></svg>Toitures Lagrave</a>
+  <nav aria-label="Navigation"><a href="#diagnostic">Votre problème</a><a href="#travaux">Travaux</a><a href="#zone">Zone</a><a href="#devis">Devis</a></nav>
   <a class="tel" href="tel:+33536491240">05 36 49 12 40</a>
 </header>
 <main id="haut">
-  <section class="tete">
-    <img src="/img/couvreurs-1920.webp" width="1920" height="1284" alt="Deux couvreurs au travail sur le faîte d'un toit">
-    <div class="tete-texte">
-      <h1>Votre couvreur à Bordeaux</h1>
-      <p>Fuites, tuiles cassées, gouttières ou toiture complète : nous venons voir, puis nous chiffrons.</p>
-      <p class="actions"><a class="b plein" href="#devis">Demander un devis</a><a class="b" href="tel:+33536491240">Appeler</a></p>
+<section class="hero">
+  <img src="/img/couvreurs-1920.webp" width="1920" height="1284" alt="Deux couvreurs au travail sur le faîte d'un toit" fetchpriority="high">
+  <div class="hero-t">
+    <h1>Couvreur<br>à Bordeaux</h1>
+    <p>Du faîtage aux gouttières, une fuite ou un toit à refaire : nous montons voir, puis nous chiffrons.</p>
+    <p class="act"><a class="b rouge" href="#devis">Demander un devis</a><a class="b clair" href="#diagnostic">Trouver mon problème</a></p>
+  </div>
+</section>
+
+<section class="diag" id="diagnostic">
+  <div class="diag-h"><h2>Où est le problème ?</h2><p>Touchez l'endroit qui vous inquiète. Vous saurez ce que c'est souvent, et ce que nous faisons.</p></div>
+  <div class="diag-g">
+    <div class="maison">
+      <svg viewBox="0 0 900 640" aria-hidden="true">
+        <defs><pattern id="tu" width="36" height="26" patternUnits="userSpaceOnUse"><rect width="36" height="26" fill="#9c4027"/><path d="M0 0h36v8a18 16 0 0 1-36 0z" fill="#b9512f"/><path d="M-18 13h36v8a18 16 0 0 1-36 0zM18 13h36v8a18 16 0 0 1-36 0z" fill="#ab482b"/></pattern><clipPath id="ct"><path d="M205 128h490l125 232H80z"/></clipPath></defs>
+        <g class="pluie"><path d="M0 -40l-7 26" style="--d:0s"/><path d="M137 31l-7 26" style="--d:0.19s"/><path d="M274 102l-7 26" style="--d:0.38s"/><path d="M411 173l-7 26" style="--d:0.5700000000000001s"/><path d="M548 244l-7 26" style="--d:0.76s"/><path d="M685 15l-7 26" style="--d:0.95s"/><path d="M822 86l-7 26" style="--d:1.1400000000000001s"/><path d="M59 157l-7 26" style="--d:0s"/><path d="M196 228l-7 26" style="--d:0.19s"/><path d="M333 -1l-7 26" style="--d:0.38s"/><path d="M470 70l-7 26" style="--d:0.5700000000000001s"/><path d="M607 141l-7 26" style="--d:0.76s"/><path d="M744 212l-7 26" style="--d:0.95s"/><path d="M881 -17l-7 26" style="--d:1.1400000000000001s"/><path d="M118 54l-7 26" style="--d:0s"/><path d="M255 125l-7 26" style="--d:0.19s"/><path d="M392 196l-7 26" style="--d:0.38s"/><path d="M529 -33l-7 26" style="--d:0.5700000000000001s"/><path d="M666 38l-7 26" style="--d:0.76s"/><path d="M803 109l-7 26" style="--d:0.95s"/><path d="M40 180l-7 26" style="--d:1.1400000000000001s"/><path d="M177 251l-7 26" style="--d:0s"/><path d="M314 22l-7 26" style="--d:0.19s"/><path d="M451 93l-7 26" style="--d:0.38s"/><path d="M588 164l-7 26" style="--d:0.5700000000000001s"/><path d="M725 235l-7 26" style="--d:0.76s"/></g>
+        <path d="M0 602h900v38H0z" fill="#22343e"/>
+        <path d="M130 360h640v242H130z" fill="#eef2f4"/><path d="M130 360h640v26H130z" fill="#cfd9de"/>
+        <path d="M215 432h118v104H215zM567 432h118v104H567z" fill="#2c4754"/><path d="M270 432h8v104h-8zM622 432h8v104h-8z" fill="#fff"/><path d="M205 536h138v10H205zM557 536h138v10H557z" fill="#b9c6cc"/>
+        <path d="M402 424h96v178h-96z" fill="#a63a1f"/><circle cx="482" cy="518" r="5" fill="#fff"/>
+        <g data-g="tuiles"><path d="M205 128h490l125 232H80z" fill="url(#tu)"/><path class="hl" d="M452 206h190l40 100H452z"/></g>
+        <g data-g="mousse" clip-path="url(#ct)"><ellipse cx="128" cy="348" rx="34" ry="9" fill="#65813d"/><ellipse cx="168" cy="330" rx="26" ry="7" fill="#86a04f"/><ellipse cx="150" cy="308" rx="20" ry="6" fill="#65813d"/><ellipse cx="205" cy="350" rx="30" ry="7" fill="#86a04f"/><ellipse cx="186" cy="286" rx="16" ry="5" fill="#65813d"/><ellipse cx="222" cy="322" rx="17" ry="5" fill="#86a04f"/><ellipse cx="118" cy="326" rx="14" ry="5" fill="#65813d"/><ellipse cx="246" cy="342" rx="13" ry="4" fill="#86a04f"/><path class="hl" d="M80 360c10-60 40-64 62-70 26-7 24-34 60-28 30 4 26 34 50 46 26 12 20 42 2 52z"/></g>
+        <g data-g="faitage"><path d="M196 112h508v22H196z" fill="#7d2f1b"/><path d="M198 108h34v26h-34z" fill="#c65c39"/><path d="M237 108h34v26h-34z" fill="#c65c39"/><path d="M276 108h34v26h-34z" fill="#c65c39"/><path d="M315 108h34v26h-34z" fill="#c65c39"/><path d="M354 108h34v26h-34z" fill="#c65c39"/><path d="M393 108h34v26h-34z" fill="#c65c39"/><path d="M432 108h34v26h-34z" fill="#c65c39"/><path d="M471 108h34v26h-34z" fill="#c65c39"/><path d="M510 108h34v26h-34z" fill="#c65c39"/><path d="M549 108h34v26h-34z" fill="#c65c39"/><path d="M588 108h34v26h-34z" fill="#c65c39"/><path d="M627 108h34v26h-34z" fill="#c65c39"/><path d="M666 108h34v26h-34z" fill="#c65c39"/><path class="hl" d="M194 104h512v34H194z"/></g>
+        <g data-g="fenetre"><path d="M300 204h104l6 92H284z" fill="#33434c"/><path d="M312 214h82l5 70H300z" fill="#a9d3e6"/><path d="M312 214h40l-32 70h-20z" fill="#cfe8f3"/><path class="hl" d="M292 196h118l8 108H276z"/></g>
+        <g data-g="cheminee"><path d="M560 48h76v160h-76z" fill="#d8dfe2"/><path d="M610 48h26v160h-26z" fill="#b4c0c6"/><path d="M550 38h96v18h-96z" fill="#5c6f79"/><path d="M572 20h20v20h-20zM604 20h20v20h-20z" fill="#b9512f"/><path d="M548 196h100v18H548z" fill="#7f929b"/><path class="hl" d="M544 30h108v190H544z"/></g>
+        <g data-g="gouttiere"><path d="M70 356h760v18a8 8 0 0 1-8 8H78a8 8 0 0 1-8-8z" fill="#8da0a9"/><path d="M742 380h20v222h-20z" fill="#8da0a9"/><path d="M738 440h28v8h-28zM738 540h28v8h-28z" fill="#6b7f89"/><path class="hl" d="M66 350h768v38h-66v214h-32V388H66z"/></g>
+      </svg>
+      <button type="button" class="pin" data-z="faitage" style="left:50%;top:19%" aria-label="Faîtage" aria-pressed="false"></button>
+      <button type="button" class="pin" data-z="cheminee" style="left:66.5%;top:19%" aria-label="Cheminée" aria-pressed="true"></button>
+      <button type="button" class="pin" data-z="fenetre" style="left:38%;top:37%" aria-label="Fenêtre de toit" aria-pressed="false"></button>
+      <button type="button" class="pin" data-z="tuiles" style="left:58%;top:43%" aria-label="Tuiles" aria-pressed="false"></button>
+      <button type="button" class="pin" data-z="mousse" style="left:19%;top:47%" aria-label="Mousse" aria-pressed="false"></button>
+      <button type="button" class="pin" data-z="gouttiere" style="left:88%;top:68%" aria-label="Gouttières" aria-pressed="false"></button>
     </div>
-  </section>
-
-  <section class="fuite">
-    <h2>Une fuite en ce moment ?</h2>
-    <p>Placez un récipient, coupez l'électricité de la pièce touchée, puis appelez-nous. Nous protégeons le toit d'abord, la réparation vient ensuite.</p>
-    <a class="b plein" href="tel:+33536491240">05 36 49 12 40</a>
-  </section>
-
-  <section class="travaux" id="travaux">
-    <div>
-      <h2>Ce que nous faisons</h2>
-      <ul>
-        <li><b>Recherche et réparation de fuites</b><span>Tuiles, solins, cheminées, fenêtres de toit.</span></li>
-        <li><b>Réfection de toiture</b><span>Dépose, charpente contrôlée, tuiles neuves ou de réemploi.</span></li>
-        <li><b>Zinguerie et gouttières</b><span>Remplacement, soudure, descentes d'eau.</span></li>
-        <li><b>Isolation par le toit</b><span>Pendant une réfection, sans perdre de surface.</span></li>
-        <li><b>Nettoyage et démoussage</b><span>Brossage doux, jamais de haute pression.</span></li>
-      </ul>
+    <div class="reponses">
+      <details name="z" data-z="faitage" data-m="Faîtage à reprendre"><summary>Faîtage</summary><p class="signe">Des tuiles faîtières ont bougé, ou le mortier se fissure.</p><p>Nous refaisons le scellement ou posons un closoir ventilé, puis nous contrôlons les tuiles voisines.</p><a class="b rouge" href="#devis">Décrire ce problème</a></details>
+      <details name="z" data-z="cheminee" data-m="Fuite près de la cheminée" open><summary>Cheminée</summary><p class="signe">Une auréole au plafond, tout près du conduit.</p><p>C'est souvent la jonction entre le conduit et les tuiles. Nous remplaçons le solin et reprenons l'étanchéité.</p><a class="b rouge" href="#devis">Décrire ce problème</a></details>
+      <details name="z" data-z="fenetre" data-m="Fuite autour d'une fenêtre de toit"><summary>Fenêtre de toit</summary><p class="signe">De l'eau ou de la condensation autour de la fenêtre.</p><p>Nous vérifions le raccord d'étanchéité avant de parler de remplacement. Le joint suffit parfois.</p><a class="b rouge" href="#devis">Décrire ce problème</a></details>
+      <details name="z" data-z="tuiles" data-m="Tuiles cassées ou déplacées"><summary>Tuiles</summary><p class="signe">Des tuiles cassées, glissées ou envolées après un coup de vent.</p><p>Nous remplaçons les tuiles abîmées par le même modèle, et nous protégeons le toit si la pluie arrive.</p><a class="b rouge" href="#devis">Décrire ce problème</a></details>
+      <details name="z" data-z="mousse" data-m="Mousse sur la toiture"><summary>Mousse</summary><p class="signe">Une couche verte qui retient l'humidité.</p><p>Brossage doux puis traitement. Jamais de haute pression : elle use les tuiles.</p><a class="b rouge" href="#devis">Décrire ce problème</a></details>
+      <details name="z" data-z="gouttiere" data-m="Gouttière qui déborde"><summary>Gouttières</summary><p class="signe">L'eau déborde ou coule le long du mur.</p><p>Nous nettoyons, ressoudons ou remplaçons la section abîmée, en zinc ou en aluminium.</p><a class="b rouge" href="#devis">Décrire ce problème</a></details>
     </div>
-    <img src="/img/tuiles-1400.webp" width="1024" height="681" alt="Tuiles canal anciennes, posées en rangs" loading="lazy">
-  </section>
+  </div>
+</section>
 
-  <section class="etapes">
-    <h2>Comment ça se passe</h2>
-    <ol>
-      <li><b>Nous montons voir</b><span>Une visite, des photos de votre toit, et des mots simples.</span></li>
-      <li><b>Vous recevez un devis</b><span>Détaillé poste par poste, avec une date de début.</span></li>
-      <li><b>Nous réparons</b><span>Chantier protégé, terrain nettoyé en partant.</span></li>
-    </ol>
-  </section>
+<section class="travaux" id="travaux">
+  <h2>Nos travaux, du petit au grand</h2>
+  <div class="tr">
+    <figure class="t1"><img src="/img/tuiles-1400.webp" width="1024" height="681" alt="Tuiles canal anciennes posées en rangs" loading="lazy"><figcaption><h3>Réfection de toiture</h3><p>Dépose, contrôle de la charpente, tuiles neuves ou de réemploi. L'isolation se fait en même temps, sans perdre de surface.</p></figcaption></figure>
+    <figure class="t2"><img src="/img/zinc-1400.webp" width="1400" height="771" alt="Toits de ville couverts de métal" loading="lazy"><figcaption><h3>Zinguerie</h3><p>Gouttières, descentes, solins et toits en zinc, façonnés et soudés.</p></figcaption></figure>
+    <div class="t3"><h3>Réparation</h3><p>Recherche de fuite, tuiles remplacées à l'identique, mise hors d'eau avant la prochaine pluie.</p><a href="#diagnostic">Trouver mon problème</a></div>
+    <div class="t4"><h3>Entretien</h3><p>Nettoyage, démoussage doux et contrôle des points sensibles, avec des photos de votre toit.</p><a href="#devis">Prévoir une visite</a></div>
+  </div>
+</section>
 
-  <section class="zone" id="zone">
-    <img src="/img/zinc-1400.webp" width="1400" height="771" alt="Toits de ville couverts de métal" loading="lazy">
-    <div>
-      <h2>Où nous intervenons</h2>
-      <p>Bordeaux, Mérignac, Pessac, Talence, Bègles, Villenave-d'Ornon, Gradignan, Léognan, Le Bouscat, Bruges et Cenon.</p>
-      <p>Votre commune n'est pas dans la liste ? Appelez, nous vous dirons franchement si nous pouvons venir.</p>
-    </div>
-  </section>
+<section class="clair-s">
+  <div class="cl-t"><h2>Un devis que vous comprenez</h2>
+    <ol><li><h3>Nous montons voir</h3><p>Une visite, des photos de votre toit, des mots simples.</p></li><li><h3>Vous lisez chaque ligne</h3><p>Matériaux, surface, main-d'œuvre et date de début. Rien n'est caché dans un forfait.</p></li><li><h3>Nous intervenons</h3><p>Abords protégés, gravats évacués, photos avant et après.</p></li></ol></div>
+  <div class="papier"><p class="pn"><b>Devis</b><span>Exemple</span></p><p class="po">Réparation autour d'une cheminée, Talence</p>
+    <dl><div><dt>Accès et protection du toit</dt><dd>180 €</dd></div><div><dt>Dépose de l'ancien solin</dt><dd>140 €</dd></div><div><dt>Solin en zinc façonné, posé</dt><dd>420 €</dd></div><div><dt>12 tuiles canal remplacées</dt><dd>110 €</dd></div><div><dt>Évacuation des gravats</dt><dd>60 €</dd></div></dl>
+    <p class="pt"><span>Total hors taxes</span><b>910 €</b></p></div>
+</section>
 
-  <section class="devis" id="devis">
-    <div>
-      <h2>Demandez votre devis</h2>
-      <p>Décrivez le problème en deux lignes. Une photo prise depuis le jardin aide beaucoup.</p>
-      <p><strong>05 36 49 12 40</strong><br>Du lundi au vendredi, de 8 h à 18 h</p>
-    </div>
-    <form>
-      <label for="n">Votre nom</label><input id="n" autocomplete="name">
-      <label for="t">Votre téléphone</label><input id="t" type="tel" autocomplete="tel">
-      <label for="v">Commune</label><input id="v" autocomplete="address-level2">
-      <label for="d">Votre toit, en deux lignes</label><textarea id="d" rows="3"></textarea>
-      <button class="b plein" type="submit">Envoyer ma demande</button>
-      <p class="retour" role="status"></p>
-    </form>
-  </section>
+<section class="zone" id="zone">
+  <div class="zo-t"><h2>Venons-nous chez vous ?</h2>
+    <form id="fz"><label for="cm">Votre commune</label><div><input id="cm" list="lc" autocomplete="off" placeholder="Pessac"><button class="b rouge" type="submit">Vérifier</button></div><datalist id="lc"><option value="Bordeaux"><option value="Le Bouscat"><option value="Bruges"><option value="Mérignac"><option value="Pessac"><option value="Talence"><option value="Bègles"><option value="Cenon"><option value="Gradignan"><option value="Villenave-d'Ornon"><option value="Léognan"></datalist></form>
+    <p class="rz" role="status">Tapez votre commune ou touchez-la sur la carte.</p></div>
+  <div class="carte"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M62-2C60 10 72 16 68 27 64 37 56 38 61 47c5 8 14 10 17 21 3 12 12 18 24 24" fill="none" stroke="#8fb9cc" stroke-width="4.5" vector-effect="none"/></svg>
+    <button type="button" data-v="Bordeaux" class="chef" style="left:56%;top:42%">Bordeaux</button><button type="button" data-v="Le Bouscat" style="left:45%;top:27%">Le Bouscat</button><button type="button" data-v="Bruges" style="left:47%;top:14%">Bruges</button><button type="button" data-v="Mérignac" style="left:27%;top:42%">Mérignac</button><button type="button" data-v="Pessac" style="left:25%;top:60%">Pessac</button><button type="button" data-v="Talence" style="left:48%;top:54%">Talence</button><button type="button" data-v="Bègles" style="left:66%;top:61%">Bègles</button><button type="button" data-v="Cenon" style="left:74%;top:32%">Cenon</button><button type="button" data-v="Gradignan" style="left:30%;top:74%">Gradignan</button><button type="button" data-v="Villenave-d'Ornon" style="left:62%;top:76%">Villenave-d'Ornon</button><button type="button" data-v="Léognan" style="left:48%;top:90%">Léognan</button><span class="gar">La Garonne</span></div>
+</section>
+
+<section class="devis" id="devis">
+  <div class="de-t"><h2>Parlez-nous de votre toit</h2><p>Une photo prise depuis le jardin nous aide déjà beaucoup.</p><p class="gros"><a href="tel:+33536491240">05 36 49 12 40</a></p><p>Du lundi au vendredi, de 8 h à 18 h</p></div>
+  <form id="fd">
+    <div class="duo"><div><label for="n">Votre nom</label><input id="n" autocomplete="name" required></div><div><label for="t">Téléphone</label><input id="t" type="tel" autocomplete="tel" required></div></div>
+    <label for="v">Commune</label><input id="v" autocomplete="address-level2">
+    <label for="d">Le problème</label><textarea id="d" rows="3"></textarea>
+    <label class="photo" for="ph"><span>Ajouter une photo du toit</span><img alt="Votre photo" hidden></label><input class="vh" id="ph" type="file" accept="image/*">
+    <button class="b rouge" type="submit">Envoyer ma demande</button>
+    <p class="ret" role="status"></p>
+  </form>
+</section>
 </main>
-<footer><p>Toitures Lagrave, couvreur à Bordeaux</p><p>Site d'exemple réalisé par <a href="/">SafeTone Studio</a></p></footer>
-<div class="appel"><a class="b plein" href="tel:+33536491240">Appeler</a><a class="b" href="#devis">Devis</a></div>
-<script>
-document.querySelector("form").addEventListener("submit", (e) => {
-  e.preventDefault();
-  e.target.querySelector(".retour").textContent = "Ceci est une démonstration : rien n'a été envoyé.";
-});
-</script>
+<footer><p><b>Toitures Lagrave</b><br>Couvreur à Bordeaux et alentour</p><p>Site d'exemple, entreprise fictive.<br>Réalisé par <a href="/">SafeTone Studio</a></p></footer>
+<div class="appel"><a class="b rouge" href="tel:+33536491240">Appeler</a><a class="b clair" href="#devis">Devis</a></div>
+<script src="couvreur.js?v=2" defer></script>
 </body>
 </html>
