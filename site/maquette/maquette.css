@@ -1,0 +1,19 @@
+@font-face{font-family:Bricolage;src:url(/fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Archivo;src:url(/fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Serif4;src:url(/fonts/source-serif-4-latin-wght-normal.woff2) format("woff2");font-weight:200 900;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;background:var(--fond);color:var(--encre);font:400 1.0625rem/1.55 var(--texte);overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-family:var(--titre);text-wrap:balance}a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.w{width:min(1280px,100% - 2*var(--m));margin-inline:auto}:root{--m:clamp(20px,4vw,56px)}
+.tete{display:flex;align-items:center;gap:32px;padding-block:18px}.tete b{font:700 1.3rem/1 var(--titre);margin-right:auto}
+.tete nav{display:flex;gap:28px}.tete nav a{text-decoration:none;font-weight:500;padding-block:8px}.tete nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.b{display:inline-block;background:var(--accent);color:var(--sur);text-decoration:none;font-weight:650;padding:14px 22px;border-radius:var(--r,0);transition:background .2s,transform .2s}.b:hover{background:var(--accent2)}.b:active{transform:translateY(1px)}
+.lead{font-size:clamp(1.12rem,1.6vw,1.3rem);line-height:1.5;max-width:36em}
+section{padding-block:clamp(72px,10vw,150px)}h2{font-size:clamp(2.1rem,4.6vw,4rem);line-height:1.02;letter-spacing:-.03em}
+.studio{background:#0b0d11;color:#fff;font:400 1rem/1.5 system-ui,sans-serif}.studio div{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;padding-block:22px}.studio a{font-weight:600}
+@media(max-width:800px){.tete nav{display:none}.tete{gap:14px}.tete .b{padding:12px 16px}}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.m{animation:monte linear both;animation-timeline:view();animation-range:entry 0% entry 45%}@keyframes monte{from{opacity:.15;transform:translateY(28px)}}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.avis{background:#0b0d11;color:#fff;font:500 .9375rem/1.4 system-ui,sans-serif;text-align:center;padding:9px 16px}
