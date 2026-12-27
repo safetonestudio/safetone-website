@@ -77,8 +77,8 @@ if (tarifs) {
   const calculer = () => {
     const f = $("[name=formule]:checked"), n = Number(pages.value);
     $("#total").textContent = euros(Number(f.value) + n * 80);
-    $("#mensuel").textContent = entretien.checked ? "puis 39\u00a0€ par mois" : "sans abonnement";
-    if (touche) formule = `${f.dataset.n}${n ? `, ${n} page${n > 1 ? "s" : ""} en plus` : ""}${entretien.checked ? ", avec entretien" : ""}, soit ${euros(Number(f.value) + n * 80)}${entretien.checked ? " puis 39\u00a0€ par mois" : ""}`;
+    $("#mensuel").textContent = entretien.checked ? "puis 25\u00a0€ par mois" : "sans abonnement";
+    if (touche) formule = `${f.dataset.n}${n ? `, ${n} page${n > 1 ? "s" : ""} en plus` : ""}${entretien.checked ? ", avec entretien" : ""}, soit ${euros(Number(f.value) + n * 80)}${entretien.checked ? " puis 25\u00a0€ par mois" : ""}`;
   };
   tarifs.addEventListener("change", () => { touche = true; calculer(); });
   $$(".pas button").forEach((b) => b.addEventListener("click", () => { pages.value = Math.min(10, Math.max(0, Number(pages.value) + Number(b.dataset.d))); touche = true; calculer(); }));
