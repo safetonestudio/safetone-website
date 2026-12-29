@@ -7,7 +7,8 @@ if(S.dataset.profil==='artisan'){
   pose('.enh h2,.duo h2,.ct h2,.zone h2','data-mots');
   pose('.h-plein>img','data-fond',10);pose('.h-cote .g>figure>img,.h-bande figure.lg>img,.prim figure>img','data-fond',5);
   pose('.duo figure','data-vrille');pose('.ct form','data-pose');
-  if(innerWidth>1000)$$('.car').forEach(u=>$$(':scope>li',u).forEach((l,i)=>l.setAttribute('data-flotte',[0,46,18,60][i%4])));
+  // Chaque colonne bouge d'un bloc, au rythme de la liste : deux cartes superposées gardent leur écart.
+  if(innerWidth>1000)$$('.car').forEach(u=>{const l=$$(':scope>li',u),X=[...new Set(l.map(e=>e.offsetLeft))].sort((a,b)=>a-b);if(X.length<2)return;u.setAttribute('data-flotte',0);l.forEach(e=>{e.setAttribute('data-suit','');e.style.setProperty('--rf',[0,46,18,60][X.indexOf(e.offsetLeft)%4])})});
   pose('.car figure,.h-cote .g>figure:not(:has(.glis))','data-incline');
 }
 if(calme)return;

@@ -8,7 +8,7 @@
 <meta name="description" content="Proposition de maquette réalisée par SafeTone Studio. Page non officielle.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/maquette/pro.css?v=3">
-<link rel="stylesheet" href="/maquette/relief.css?v=1">
+<link rel="stylesheet" href="/maquette/relief.css?v=2">
 <link rel="stylesheet" href="/maquette/artisan.css?v=1">
 <style>:root{--fond:#fff;--encre:#1b1a17;--accent:#8a5a00;--accent2:#6d4700;--sur:#fff;--voile:#f5f2ea;--voile2:#e9e3d5;--nuit:#211d14;--titre:Archivo,sans-serif;--gr:740;--la:90%;}.h-cote figure{--x:50%}.avt{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x)) 0 0)}.avt img{filter:grayscale(.82) sepia(.22) brightness(.74) contrast(.82)}.bar{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#fff}.bar::after{content:"";position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50' fill='none' stroke='%231b1a17' stroke-width='3'%3E%3Cpath d='M19 17l-8 8 8 8M31 17l8 8-8 8'/%3E%3C/svg%3E")}.et{position:absolute;bottom:14px;background:var(--nuit);color:#fff;padding:7px 13px;border-radius:4px;font-weight:600}.et.ea{left:14px}.et.ep{right:14px}.h-cote figure:has(.glis:focus-visible){outline:4px solid var(--accent)}#secteur .vil li{background:#fff}</style>
 <script>document.documentElement.classList.add('js')</script>
@@ -25,6 +25,6 @@
 <aside class="studio"><div class="w"><p>Proposition de maquette par SafeTone Studio. Ce n'est pas le site officiel de l'entreprise. Les photos sont provisoires, les vôtres prendront leur place.</p><a href="/">safetonestudio.com</a></div></aside>
 <div class="bas"><a class="b" href="tel:+33688324250">Appeler</a><a class="b s" href="#contact">Écrire</a></div>
 <script>const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add("v");io.unobserve(e.target)}}),{rootMargin:"0px 0px -6% 0px"});document.querySelectorAll(".m").forEach(e=>io.observe(e));const doux=matchMedia("(prefers-reduced-motion:reduce)").matches,vu=(e,f,s=.45)=>{const o=new IntersectionObserver(l=>{if(l[0].isIntersecting){o.disconnect();f()}},{threshold:s});o.observe(e)},glisse=(e,a,b,d=1500)=>{if(doux)return e(b);const t=performance.now(),g=n=>{const k=Math.min(1,(n-t)/d),q=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;e(a+(b-a)*q);k<1&&requestAnimationFrame(g)};requestAnimationFrame(g)};const f=document.querySelector("form");f.addEventListener("submit",e=>{e.preventDefault();f.querySelector("output").textContent="Ceci est une maquette : rien n'a été envoyé. Sur le vrai site, le message arrive dans la boîte de l'entreprise."});const hf=document.querySelector(".h figure"),gl=document.querySelector(".glis"),mx=x=>hf.style.setProperty("--x",x+"%");let mb=0;gl.addEventListener("input",()=>{mb=1;mx(gl.value)});if(!doux){mx(100);setTimeout(()=>glisse(x=>{if(!mb){mx(x);gl.value=x}},100,34,2200),1100)}</script>
-<script src="/maquette/relief.js?v=1" data-profil="artisan"></script>
+<script src="/maquette/relief.js?v=2" data-profil="artisan"></script>
 </body>
 </html>
