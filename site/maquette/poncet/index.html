@@ -8,6 +8,8 @@
 <meta name="description" content="Proposition de maquette réalisée par SafeTone Studio. Page non officielle.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/maquette/pro.css?v=3">
+<link rel="stylesheet" href="/maquette/relief.css?v=1">
+<link rel="stylesheet" href="/maquette/artisan.css?v=1">
 <style>:root{--fond:#fff;--encre:#1a231c;--accent:#2c6137;--accent2:#214c2a;--sur:#fff;--voile:#f0f4ef;--voile2:#e0e8de;--nuit:#16271b;--titre:Bricolage,sans-serif;}.h-plein .w{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,72px);align-items:end}.cal{background:#fff;color:var(--encre);border-radius:var(--r);padding:clamp(22px,2.4vw,34px)}.cal h2{font-size:clamp(1.4rem,2vw,1.75rem);margin:0 0 16px}.ch{display:grid;gap:8px}.ch a{display:block;padding:14px 18px;background:var(--voile);color:var(--encre);border-radius:var(--r);font-weight:600;text-decoration:none}.ch a:hover,.ch a:focus-visible{background:var(--accent);color:#fff}.h-plein .prov{top:20px;bottom:auto;left:auto;right:var(--m)}@media(max-width:800px){.h-plein .w{grid-template-columns:1fr;padding-top:96px}.h-plein .prov{left:var(--m);right:auto}}</style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -23,5 +25,6 @@
 <aside class="studio"><div class="w"><p>Proposition de maquette par SafeTone Studio. Ce n'est pas le site officiel de l'entreprise. Les photos sont provisoires, les vôtres prendront leur place.</p><a href="/">safetonestudio.com</a></div></aside>
 <div class="bas"><a class="b" href="tel:+33385513074">Appeler</a><a class="b s" href="#contact">Écrire</a></div>
 <script>const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add("v");io.unobserve(e.target)}}),{rootMargin:"0px 0px -6% 0px"});document.querySelectorAll(".m").forEach(e=>io.observe(e));const doux=matchMedia("(prefers-reduced-motion:reduce)").matches,vu=(e,f,s=.45)=>{const o=new IntersectionObserver(l=>{if(l[0].isIntersecting){o.disconnect();f()}},{threshold:s});o.observe(e)},glisse=(e,a,b,d=1500)=>{if(doux)return e(b);const t=performance.now(),g=n=>{const k=Math.min(1,(n-t)/d),q=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;e(a+(b-a)*q);k<1&&requestAnimationFrame(g)};requestAnimationFrame(g)};const f=document.querySelector("form");f.addEventListener("submit",e=>{e.preventDefault();f.querySelector("output").textContent="Ceci est une maquette : rien n'a été envoyé. Sur le vrai site, le message arrive dans la boîte de l'entreprise."});document.querySelectorAll("[data-p]").forEach(a=>a.addEventListener("click",()=>{f.elements.projet.value=a.dataset.p}))</script>
+<script src="/maquette/relief.js?v=1" data-profil="artisan"></script>
 </body>
 </html>
