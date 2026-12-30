@@ -1,0 +1,9 @@
+// Points sur la voiture, forfaits et rendez-vous : tout ce qui est choisi va dans la demande.
+const Z=JSON.parse($('#donnees').textContent),pris=new Set,forf=new Set;
+const maj=()=>{const t=[...[...pris].map(i=>Z[i].nom),...forf];$('#choisi').textContent=t.length?'Vous avez choisi : '+t.join(', ')+'.':"Rien de sélectionné pour l'instant. Décrivez simplement le souci."};
+$$('.pt').forEach(p=>{p.style.setProperty('--x',parseFloat(p.style.left))});
+$$('[data-z]').forEach(b=>b.onclick=()=>{const i=+b.dataset.z,on=!pris.has(i);on?pris.add(i):pris.delete(i);$$(`[data-z="${i}"]`).forEach(x=>x.setAttribute('aria-pressed',on));const m=on?i:[...pris].pop();
+  $('#zn').textContent=m===undefined?'Touchez une partie de la voiture':`${Z[m].nom}, côté ${Z[m].cote}`;$('#zt').textContent=m===undefined?"Vous verrez ce que nous regardons en premier. Vous pouvez en choisir plusieurs, elles s'ajoutent à votre demande.":Z[m].texte;maj()});
+$$('[data-f]').forEach(b=>b.onclick=()=>{const n=b.dataset.f,on=!forf.has(n);on?forf.add(n):forf.delete(n);b.setAttribute('aria-pressed',on);$('em',b).textContent=on?'Choisi':'Choisir';maj()});
+const jour=$('#c-jour'),mom=$('#c-moment'),tous=[...mom.options].map(o=>o.text),mo=()=>{const[y,m,j]=jour.value.split('-').map(Number),pm=Site.plages(new Date(y,m-1,j)).some(p=>p[1]>13*60),g=mom.value;mom.innerHTML='';tous.slice(0,pm?3:2).forEach(t=>mom.add(new Option(t)));if([...mom.options].some(x=>x.value===g))mom.value=g};Site.jours(jour,1,10);mo();jour.onchange=mo;
+Site.demande($('#demande'),'Demande de rendez-vous',f=>['Voiture : '+f.auto.value+(f.plaque.value?', '+f.plaque.value.toUpperCase():''),pris.size&&'Zones : '+[...pris].map(i=>Z[i].nom).join(', '),forf.size&&'Forfaits : '+[...forf].join(', '),`Dépôt : ${jour.selectedOptions[0].text}, ${mom.value.toLowerCase()}`,f.message.value&&'Souci : '+f.message.value,f.pret?.checked&&'Voiture de courtoisie demandée','Nom : '+f.nom.value,'Téléphone : '+f.tel.value]);
