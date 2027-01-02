@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Boulangerie BLG, boulangerie pâtisserie à Brive-la-Gaillarde (proposition de SafeTone Studio)</title>
+<meta name="description" content="Proposition de site préparée par SafeTone Studio pour Boulangerie BLG. Ce n'est pas son site officiel.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="socle/relief.css">
+<link rel="stylesheet" href="socle/base.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--acc:#f0a92e;--acc-t:#211503;--nuit:#3a1420;--fond:#f0e9ea;--pan:#e5d6d9;--papier:#fdfbfb;--encre:#2c1118;--doux:#6b4a52;--ciel1:#f0a92e;--jt1:#211503;--ciel2:#d9c3c8;--jt2:#2c1118;--ciel3:#3a1420}</style>
+</head>
+<body class="o-gauche sans-heure">
+<p class="exemple">Proposition préparée pour Boulangerie BLG par <a href="https://safetonestudio.com/">SafeTone Studio</a>. Ce n'est pas le site officiel. Photos provisoires, textes à valider ensemble.</p>
+<header class="tete" id="haut"><a class="nom" href="#haut">Boulangerie BLG</a><nav aria-label="Menu"><a href="#journee">La boutique</a><a href="#carte">Carte</a><a href="#gateaux">Gâteaux</a><a href="#venir">Horaires</a></nav><a class="b" href="#carte">Réserver</a></header>
+<main>
+<section class="hero" id="hero" style="--lo:1.00">
+ <div class="hero-t"><h1>Le pain, puis le dessert</h1><p class="lead">Boulangerie BLG, avenue Ribot à Brive. Pains, viennoiseries et entremets, élaborés par notre équipe.</p><p class="etat" id="etat" aria-live="polite">Ouvert du lundi au samedi, dès 6 h 30.</p><div class="act"><a class="b" href="#carte">Réserver</a><a class="b s" href="#venir">Venir à la boutique</a></div></div>
+ <figure id="miche"><img src="img/pate.webp" width="960" height="640" alt="Pâte à pain façonnée à deux mains sur un plan fariné" style="object-position:50% 50%" fetchpriority="high"></figure>
+</section>
+<section class="journee" id="journee" data-scene data-pas="0" data-nb="4"><div class="j-fixe">
+ <div class="w tj"><div><h2 data-mots>À chacun sa vitrine</h2><p>Le pain du jour, le goûter et le dessert du week-end.</p></div></div>
+ <div class="bande" id="bande"><button type="button" class="pan on" data-t="" aria-pressed="true"><img src="img/miche.webp" width="960" height="1440" alt="Miche dorée posée sur une planche" loading="lazy" ><span class="et"><b>Les pains</b><span class="d">Tradition, céréales, complet, bio et campagne.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/croissants.webp" width="960" height="638" alt="Croissants dorés sur une plaque de four" loading="lazy" ><span class="et"><b>Le matin</b><span class="d">Viennoiseries, pour commencer doucement.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/macarons.webp" width="960" height="640" alt="Macarons de toutes les couleurs" loading="lazy" ><span class="et"><b>Le goûter</b><span class="d">Mignardises et macarons.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/entremets.webp" width="960" height="640" alt="Gâteau blanc au citron sur un pied en verre" loading="lazy" ><span class="et"><b>Le dessert</b><span class="d">Entremets de la maison, à partager.</span></span></button></div>
+</div></section>
+<section class="carte" id="carte"><div class="w">
+ <div class="tc"><h2 data-mots>Mettre de côté</h2><p>Choisissez ici, payez en boutique. L’équipe vous confirme le prix.</p></div>
+ <form id="commande" class="gc"><div class="feuille" data-pose><div class="gr"><figure><img src="img/seigle.webp" width="1000" height="667" alt="Pains de campagne farinés" loading="lazy" ></figure><div><h3>Pains</h3><ul><li data-p="0"><span><b>Baguette tradition</b></span></li><li data-p="0"><span><b>Pain aux céréales</b></span></li><li data-p="0"><span><b>Pain complet</b></span></li><li data-p="0"><span><b>Pain bio</b></span></li><li data-p="0"><span><b>Pain de campagne</b></span></li></ul></div></div><div class="gr"><figure><img src="img/viennoiserie.webp" width="960" height="640" alt="Croissants dans un plat, à côté d’un café" loading="lazy" ></figure><div><h3>Douceurs</h3><ul><li data-p="0"><span><b>Viennoiseries</b><i>Précisez lesquelles à la boutique</i></span></li><li data-p="0"><span><b>Mignardises</b></span></li><li data-p="0"><span><b>Macarons</b></span></li></ul></div></div><div class="gr"><figure><img src="img/anniversaire.webp" width="960" height="640" alt="Gâteau d’anniversaire garni de bougies" loading="lazy" ></figure><div><h3>À commander</h3><ul><li data-p="0"><span><b>Entremets</b><i>Dites-nous pour combien de personnes</i></span></li></ul></div></div></div>
+ <div class="panier" id="panier"><div class="ticket"><h3>Votre réserve</h3><p class="vide" id="vide">Touchez + à côté d'un produit pour l'ajouter.</p><ul id="lignes"></ul><p class="total" id="total" hidden><span>Prix confirmé par la boutique</span><b></b></p>
+  <div class="ch2"><label for="c-jour"><span>Jour du retrait</span><select id="c-jour" name="jour"></select></label><label for="c-heure"><span>Heure</span><select id="c-heure" name="heure"></select></label></div><label for="c-nom"><span>Votre nom</span><input id="c-nom" name="nom" required data-m="Indiquez votre nom." autocomplete="name" type="text"></label><label for="c-tel"><span>Votre téléphone</span><input id="c-tel" name="tel" required data-m="Indiquez votre téléphone, pour vous joindre en cas de souci." autocomplete="tel" type="tel" inputmode="tel"></label>
+  <button class="b">Envoyer ma demande</button><output class="retour" aria-live="polite"></output></div></div></form>
+</div></section>
+<section class="gateaux" id="gateaux"><figure class="g1"><img src="img/chocolat.webp" width="960" height="640" alt="Chocolat, cannelle et menthe sur une ardoise" loading="lazy" data-fond="9"></figure>
+ <div class="gt"><h2 data-mots>Noisette, nougat, abricot</h2><p>Biscuit aux noisettes, mousse nougat au miel, compotée d’abricot : un entremets de la maison. Appelez-nous pour réserver le prochain.</p><p class="tel" data-monte="2"><a href="tel:+33555235916">05 55 23 59 16</a></p></div>
+ <figure class="g2" data-flotte="50"><img src="img/coffret.webp" width="1000" height="1500" alt="Macarons sur une feuille de cuisson" loading="lazy" ></figure></section>
+<section class="venir" id="venir"><div class="w gv"><figure data-rideau><img src="img/etageres.webp" width="819" height="1024" alt="Pains rangés sur des étagères en bois" loading="lazy" ></figure><div class="vt"><h2 data-mots>Avenue Ribot</h2><div class="acces"><p>143 avenue Ribot, 19100 Brive-la-Gaillarde</p><p class="liens"><a class="b" href="tel:+33555235916">05 55 23 59 16</a><a class="b s" href="https://www.google.com/maps/search/?api=1&amp;query=Boulangerie%20BLG%20143%20avenue%20Ribot%2C%2019100%20Brive-la-Gaillarde">Voir l'itinéraire</a></p></div></div><div class="hor"><h3>Horaires d'ouverture</h3><ul id="horaires" data-d0="5" data-d1="21"><li data-j="1" data-o="6:30-19:30"><b>Lundi</b><span class="p">6 h 30 à 19 h 30</span><i class="fr" aria-hidden="true"><i style="left:9.4%;width:81.3%"></i></i></li><li data-j="2" data-o="6:30-19:30"><b>Mardi</b><span class="p">6 h 30 à 19 h 30</span><i class="fr" aria-hidden="true"><i style="left:9.4%;width:81.3%"></i></i></li><li data-j="3" data-o="6:30-19:30"><b>Mercredi</b><span class="p">6 h 30 à 19 h 30</span><i class="fr" aria-hidden="true"><i style="left:9.4%;width:81.3%"></i></i></li><li data-j="4" data-o="6:30-19:30"><b>Jeudi</b><span class="p">6 h 30 à 19 h 30</span><i class="fr" aria-hidden="true"><i style="left:9.4%;width:81.3%"></i></i></li><li data-j="5" data-o="6:30-19:30"><b>Vendredi</b><span class="p">6 h 30 à 19 h 30</span><i class="fr" aria-hidden="true"><i style="left:9.4%;width:81.3%"></i></i></li><li data-j="6" data-o="6:30-19:00"><b>Samedi</b><span class="p">6 h 30 à 19 h</span><i class="fr" aria-hidden="true"><i style="left:9.4%;width:78.1%"></i></i></li><li data-j="0" class="ferme"><b>Dimanche</b><span class="p">Fermé</span><i class="fr" aria-hidden="true"></i></li></ul></div></div></section>
+</main>
+<footer class="pied"><div class="w"><p class="gn sg">À demain, avenue Ribot</p><div class="pg"><p>Boulangerie BLG<br>143 avenue Ribot, 19100 Brive-la-Gaillarde</p><p><a href="tel:+33555235916">05 55 23 59 16</a><br>Ouvert du lundi au samedi, dès 6 h 30.</p><p><a href="https://safetonestudio.com/mentions-legales/">Mentions légales</a><br>Proposition de site par<br><a href="https://safetonestudio.com/">SafeTone Studio</a></p></div></div></footer>
+<a class="bas b" href="#panier" id="bas" hidden></a>
+<script type="application/json" id="reglages">{"exemple":true,"email":"","nom":"Boulangerie BLG","feries":"ferme","fermetures":[]}</script>
+<script src="socle/site.js"></script>
+<script src="app.js"></script>
+<script src="socle/relief.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Le Comptoir Bordelais, épicerie fine à Bordeaux (proposition de SafeTone Studio)</title>
+<meta name="description" content="Proposition de site préparée par SafeTone Studio pour Le Comptoir Bordelais. Ce n'est pas son site officiel.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="socle/relief.css">
+<link rel="stylesheet" href="socle/base.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--acc:#8a1f3a;--acc-t:#fff;--nuit:#1d3a55;--fond:#e5ecf1;--pan:#cfdde7;--papier:#fbfcfd;--encre:#17242f;--doux:#485a69}</style>
+</head>
+<body class="o-gauche j-cartes sans-heure">
+<p class="exemple">Proposition préparée pour Le Comptoir Bordelais par <a href="https://safetonestudio.com/">SafeTone Studio</a>. Ce n'est pas le site officiel. Photos provisoires, textes à valider ensemble.</p>
+<header class="tete" id="haut"><a class="nom" href="#haut">Le Comptoir Bordelais</a><nav aria-label="Menu"><a href="#journee">Rayons</a><a href="#carte">Spécialités</a><a href="#gateaux">Coffrets</a><a href="#venir">Horaires</a></nav><a class="b" href="#carte">Ma liste</a></header>
+<main>
+<section class="hero" id="hero" style="--lo:0.93">
+ <div class="hero-t"><h1>Le Comptoir Bordelais</h1><p class="lead">Épicerie fine rue des Piliers de Tutelle, à Bordeaux. Toutes les spécialités du Sud-Ouest et d’ailleurs.</p><p class="etat" id="etat" aria-live="polite">Ouvert du lundi au samedi, de 10 h à 19 h.</p><div class="act"><a class="b" href="#carte">Faire mettre de côté</a><a class="b s" href="#venir">Venir à la boutique</a></div></div>
+ <figure id="miche"><img src="img/bocaux.webp" width="960" height="640" alt="Étagères bleues remplies de bocaux en verre" style="object-position:50% 50%" fetchpriority="high"></figure>
+</section>
+<section class="journee" id="journee" data-scene data-pas="0" data-nb="4"><div class="j-fixe">
+ <div class="w tj"><div><h2 data-mots>Faites le tour des rayons</h2><p>Du sucré, du salé et de quoi remplir la cave.</p></div></div>
+ <div class="bande" id="bande"><button type="button" class="pan on" data-t="" aria-pressed="true"><img src="img/vin.webp" width="960" height="641" alt="Du vin rouge versé dans un verre" loading="lazy" ><span class="et"><b>La cave</b><span class="d">Vins, spiritueux et bières.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/miel.webp" width="960" height="643" alt="Deux pots de miel et une cuillère en bois" loading="lazy" ><span class="et"><b>Le sucré</b><span class="d">Miels, confitures, cafés et douceurs de Bordeaux.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/planche.webp" width="960" height="640" alt="Planche de charcuterie et de fromages partagée à table" loading="lazy" ><span class="et"><b>Le salé</b><span class="d">Foie gras, terrines et conserves.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/huiles.webp" width="960" height="640" alt="Bouteilles d’huile d’olive alignées" loading="lazy" ><span class="et"><b>L’assaisonnement</b><span class="d">Huiles d’olive et épices.</span></span></button></div>
+</div></section>
+<section class="carte" id="carte"><div class="w">
+ <div class="tc"><h2 data-mots>Votre liste de courses</h2><p>Touchez ce qui vous tente. La boutique vérifie, vous rappelle et met de côté.</p></div>
+ <form id="commande" class="gc"><div class="feuille" data-pose><div class="gr"><div><h3>Douceurs de Bordeaux</h3><ul><li data-p="0"><span><b>Canelés</b></span></li><li data-p="0"><span><b>Bouchons de Bordeaux</b></span></li><li data-p="0"><span><b>Macarons de Saint-Émilion</b></span></li><li data-p="0"><span><b>Sarments du Médoc</b><i>Fins bâtonnets de chocolat</i></span></li><li data-p="0"><span><b>Raisins au Sauternes</b></span></li></ul></div></div><div class="gr"><figure><img src="img/epices.webp" width="960" height="640" alt="Épices de couleurs dans des coupelles blanches" loading="lazy" ></figure><div><h3>À table</h3><ul><li data-p="0"><span><b>Foie gras</b></span></li><li data-p="0"><span><b>Terrine</b></span></li><li data-p="0"><span><b>Huile d’olive</b></span></li><li data-p="0"><span><b>Épices</b></span></li></ul></div></div><div class="gr"><div><h3>Cave et coffrets</h3><ul><li data-p="0"><span><b>Une bouteille de vin</b><i>Dites-nous le plat ou l’occasion</i></span></li><li data-p="0"><span><b>Un spiritueux</b></span></li><li data-p="0"><span><b>Un coffret composé</b><i>Selon votre budget</i></span></li></ul></div></div></div>
+ <div class="panier" id="panier"><div class="ticket"><h3>Votre liste</h3><p class="vide" id="vide">Touchez + à côté d'un produit pour l'ajouter.</p><ul id="lignes"></ul><p class="total" id="total" hidden><span>Prix confirmé par la boutique</span><b></b></p>
+  <div class="ch2"><label for="c-jour"><span>Jour du retrait</span><select id="c-jour" name="jour"></select></label><label for="c-heure"><span>Heure</span><select id="c-heure" name="heure"></select></label></div><label for="c-nom"><span>Votre nom</span><input id="c-nom" name="nom" required data-m="Indiquez votre nom, pour préparer le sachet." autocomplete="name" type="text"></label><label for="c-tel"><span>Votre téléphone</span><input id="c-tel" name="tel" required data-m="Indiquez votre téléphone, pour vous joindre en cas de souci." autocomplete="tel" type="tel" inputmode="tel"></label>
+  <button class="b">Envoyer ma liste</button><output class="retour" aria-live="polite"></output></div></div></form>
+</div></section>
+<section class="gateaux" id="gateaux"><figure class="g1"><img src="img/coffrets.webp" width="960" height="640" alt="Petits paquets cadeaux et deux coupes sur une table en bois" loading="lazy" data-fond="9"></figure>
+ <div class="gt"><h2 data-mots>Un coffret à offrir ?</h2><p>Un proche, un client ou une équipe : donnez-nous votre budget et vos goûts, on compose avec vous.</p><dl data-monte="1"><div><dt>5 000</dt><dd>références en boutique</dd></div><div><dt>480</dt><dd>fournisseurs</dd></div></dl><p class="tel" data-monte="2"><a href="tel:+33556792261">05 56 79 22 61</a></p></div>
+ <figure class="g2" data-flotte="50"><img src="img/plateau-coeur.webp" width="1125" height="1500" alt="Plateau garni en forme de cœur" loading="lazy" ></figure></section>
+<section class="venir" id="venir"><div class="w gv"><figure data-rideau><img src="img/macarons.webp" width="960" height="640" alt="Macarons colorés sur fond sombre" loading="lazy" ></figure><div class="vt"><h2 data-mots>Passer au comptoir</h2><div class="acces"><p>1 bis rue des Piliers de Tutelle, 33000 Bordeaux</p><p class="liens"><a class="b" href="tel:+33556792261">05 56 79 22 61</a><a class="b s" href="https://www.google.com/maps/search/?api=1&amp;query=Le%20Comptoir%20Bordelais%201%20bis%20rue%20des%20Piliers%20de%20Tutelle%2C%2033000%20Bordeaux">Voir l'itinéraire</a></p></div></div><div class="hor"><h3>Horaires d'ouverture</h3><ul id="horaires" data-d0="9" data-d1="20"><li data-j="1" data-o="10:00-19:00"><b>Lundi</b><span class="p">10 h à 19 h</span><i class="fr" aria-hidden="true"><i style="left:9.1%;width:81.8%"></i></i></li><li data-j="2" data-o="10:00-19:00"><b>Mardi</b><span class="p">10 h à 19 h</span><i class="fr" aria-hidden="true"><i style="left:9.1%;width:81.8%"></i></i></li><li data-j="3" data-o="10:00-19:00"><b>Mercredi</b><span class="p">10 h à 19 h</span><i class="fr" aria-hidden="true"><i style="left:9.1%;width:81.8%"></i></i></li><li data-j="4" data-o="10:00-19:00"><b>Jeudi</b><span class="p">10 h à 19 h</span><i class="fr" aria-hidden="true"><i style="left:9.1%;width:81.8%"></i></i></li><li data-j="5" data-o="10:00-19:00"><b>Vendredi</b><span class="p">10 h à 19 h</span><i class="fr" aria-hidden="true"><i style="left:9.1%;width:81.8%"></i></i></li><li data-j="6" data-o="10:00-19:00"><b>Samedi</b><span class="p">10 h à 19 h</span><i class="fr" aria-hidden="true"><i style="left:9.1%;width:81.8%"></i></i></li><li data-j="0" class="ferme"><b>Dimanche</b><span class="p">Fermé</span><i class="fr" aria-hidden="true"></i></li></ul></div></div></section>
+</main>
+<footer class="pied"><div class="w"><p class="gn sg">Artisans du goût</p><div class="pg"><p>Le Comptoir Bordelais<br>1 bis rue des Piliers de Tutelle, 33000 Bordeaux</p><p><a href="tel:+33556792261">05 56 79 22 61</a><br>Ouvert du lundi au samedi, de 10 h à 19 h.</p><p><a href="https://safetonestudio.com/mentions-legales/">Mentions légales</a><br>Proposition de site par<br><a href="https://safetonestudio.com/">SafeTone Studio</a></p></div></div></footer>
+<a class="bas b" href="#panier" id="bas" hidden></a>
+<script type="application/json" id="reglages">{"exemple":true,"email":"","nom":"Le Comptoir Bordelais","feries":"ferme","fermetures":[]}</script>
+<script src="socle/site.js"></script>
+<script src="app.js"></script>
+<script src="socle/relief.js"></script>
+</body>
+</html>

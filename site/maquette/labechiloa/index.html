@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Boulangerie Labechiloa, boulangerie artisanale à Saint-Jean-de-Luz (proposition de SafeTone Studio)</title>
+<meta name="description" content="Proposition de site préparée par SafeTone Studio pour Boulangerie Labechiloa. Ce n'est pas son site officiel.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="socle/relief.css">
+<link rel="stylesheet" href="socle/base.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--acc:#c3262e;--acc-t:#fff;--nuit:#12324a;--fond:#e8edf0;--pan:#d5dfe5;--papier:#fbfcfc;--encre:#14242f;--doux:#47596a;--ciel1:#c3262e;--jt1:#fff;--ciel2:#e8edf0;--jt2:#14242f;--ciel3:#1f5a50}</style>
+</head>
+<body class="o-claire sans-heure">
+<p class="exemple">Proposition préparée pour Boulangerie Labechiloa par <a href="https://safetonestudio.com/">SafeTone Studio</a>. Ce n'est pas le site officiel. Photos provisoires, textes à valider ensemble.</p>
+<header class="tete" id="haut"><a class="nom" href="#haut">Boulangerie Labechiloa</a><nav aria-label="Menu"><a href="#journee">Chez nous</a><a href="#carte">Carte</a><a href="#gateaux">Gâteaux</a><a href="#venir">Horaires</a></nav><a class="b" href="#carte">Réserver</a></header>
+<main>
+<section class="hero" id="hero" style="--lo:1.00">
+ <div class="hero-t"><h1>Le pain cuit à votre goût</h1><p class="lead">Boulangerie Labechiloa, à Saint-Jean-de-Luz. Tous nos pains sont pétris et façonnés chez nous, de façon artisanale.</p><p class="etat" id="etat" aria-live="polite">Ouvert tous les jours, dès 7 h.</p><div class="act"><a class="b" href="#carte">Réserver mon pain</a><a class="b s" href="#venir">Venir à la boutique</a></div></div>
+ <figure id="miche"><img src="img/miche.webp" width="960" height="1344" alt="Une miche dorée tenue à deux mains" style="object-position:50% 62%" fetchpriority="high"></figure>
+</section>
+<section class="journee" id="journee" data-scene data-pas="0" data-nb="4"><div class="j-fixe">
+ <div class="w tj"><div><h2 data-mots>Chez nous, tout part de la pâte</h2><p>Bien cuit ou plutôt tendre : dites-nous comment vous l’aimez.</p></div></div>
+ <div class="bande" id="bande"><button type="button" class="pan on" data-t="" aria-pressed="true"><img src="img/pain-olives.webp" width="960" height="640" alt="Pain tranché entouré d’olives" loading="lazy" ><span class="et"><b>Les pains</b><span class="d">Pain traditionnel et pains spéciaux, cuits à votre goût.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/croissants.webp" width="1000" height="1333" alt="Des croissants dorés, empilés" loading="lazy" ><span class="et"><b>Le matin</b><span class="d">Croissants et autres viennoiseries, pour le petit déjeuner.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/croissant-garni.webp" width="960" height="536" alt="Un croissant garni sur un comptoir" loading="lazy" ><span class="et"><b>Le midi</b><span class="d">Sandwichs, croques, pains bagnats et quiches.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/gateaux.webp" width="1000" height="1500" alt="Un gâteau à étages, crème et agrumes, sur un pied blanc" loading="lazy" ><span class="et"><b>Desserts</b><span class="d">Gâteau basque, mille-feuille et desserts à partager.</span></span></button></div>
+</div></section>
+<section class="carte" id="carte"><div class="w">
+ <div class="tc"><h2 data-mots>Mettre de côté</h2><p>Choisissez ici, payez en boutique. La boulangerie vous confirme le prix.</p></div>
+ <form id="commande" class="gc"><div class="feuille" data-pose><div class="gr"><figure><img src="img/pain-romarin.webp" width="960" height="637" alt="Un pain de campagne et du romarin sur un torchon bleu" loading="lazy" ></figure><div><h3>Pains</h3><ul><li data-p="0"><span><b>Pain traditionnel</b><i>Dites-nous la cuisson : tendre, dorée ou bien cuite</i></span></li><li data-p="0"><span><b>Pain spécial</b><i>Selon la fournée du jour</i></span></li></ul></div></div><div class="gr"><figure><img src="img/jambon.webp" width="1000" height="671" alt="Un sandwich au jambon dans une baguette" loading="lazy" ></figure><div><h3>Le midi</h3><ul><li data-p="0"><span><b>Sandwich</b></span></li><li data-p="0"><span><b>Croque</b></span></li><li data-p="0"><span><b>Pain bagnat</b></span></li><li data-p="0"><span><b>Quiche</b></span></li></ul></div></div><div class="gr"><div><h3>Douceurs</h3><ul><li data-p="0"><span><b>Gâteau basque</b></span></li><li data-p="0"><span><b>Mille-feuille</b></span></li><li data-p="0"><span><b>Viennoiseries</b><i>Précisez lesquelles à la boutique</i></span></li></ul></div></div></div>
+ <div class="panier" id="panier"><div class="ticket"><h3>Votre réserve</h3><p class="vide" id="vide">Touchez + à côté d'un produit pour l'ajouter.</p><ul id="lignes"></ul><p class="total" id="total" hidden><span>Prix confirmé par la boutique</span><b></b></p>
+  <div class="ch2"><label for="c-jour"><span>Jour du retrait</span><select id="c-jour" name="jour"></select></label><label for="c-heure"><span>Heure</span><select id="c-heure" name="heure"></select></label></div><label for="c-nom"><span>Votre nom</span><input id="c-nom" name="nom" required data-m="Indiquez votre nom, pour préparer le sachet." autocomplete="name" type="text"></label><label for="c-tel"><span>Votre téléphone</span><input id="c-tel" name="tel" required data-m="Indiquez votre téléphone, pour vous joindre en cas de souci." autocomplete="tel" type="tel" inputmode="tel"></label>
+  <button class="b">Envoyer ma demande</button><output class="retour" aria-live="polite"></output></div></div></form>
+</div></section>
+<section class="gateaux" id="gateaux"><figure class="g1"><img src="img/tarte.webp" width="960" height="640" alt="Une tarte dorée qui refroidit sur une grille" loading="lazy" data-fond="9"></figure>
+ <div class="gt"><h2 data-mots>Un dessert pour la tablée ?</h2><p>Dites-nous combien vous serez et pour quel jour. Un coup de fil suffit pour réserver.</p><p class="tel" data-monte="2"><a href="tel:+33559851259">05 59 85 12 59</a></p></div>
+ <figure class="g2" data-flotte="50"><img src="img/macarons.webp" width="1280" height="850" alt="Trois macarons de couleurs différentes" loading="lazy" ></figure></section>
+<section class="venir" id="venir"><div class="w gv"><figure data-rideau><img src="img/tranche.webp" width="1024" height="683" alt="Une tranche de pain que l’on beurre à table" loading="lazy" ></figure><div class="vt"><h2 data-mots>Venir à la boulangerie</h2><div class="acces"><p>8 rue Louis-Fortuné Loquin, 64500 Saint-Jean-de-Luz</p><p class="liens"><a class="b" href="tel:+33559851259">05 59 85 12 59</a><a class="b s" href="https://www.google.com/maps/search/?api=1&amp;query=Boulangerie%20Labechiloa%208%20rue%20Louis-Fortun%C3%A9%20Loquin%2C%2064500%20Saint-Jean-de-Luz">Voir l'itinéraire</a></p></div></div><div class="hor"><h3>Horaires d'ouverture</h3><ul id="horaires" data-d0="6" data-d1="21"><li data-j="1" data-o="7:00-19:15"><b>Lundi</b><span class="p">7 h à 19 h 15</span><i class="fr" aria-hidden="true"><i style="left:6.7%;width:81.7%"></i></i></li><li data-j="2" data-o="7:00-19:15"><b>Mardi</b><span class="p">7 h à 19 h 15</span><i class="fr" aria-hidden="true"><i style="left:6.7%;width:81.7%"></i></i></li><li data-j="3" data-o="7:00-19:15"><b>Mercredi</b><span class="p">7 h à 19 h 15</span><i class="fr" aria-hidden="true"><i style="left:6.7%;width:81.7%"></i></i></li><li data-j="4" data-o="7:00-19:15"><b>Jeudi</b><span class="p">7 h à 19 h 15</span><i class="fr" aria-hidden="true"><i style="left:6.7%;width:81.7%"></i></i></li><li data-j="5" data-o="7:00-19:15"><b>Vendredi</b><span class="p">7 h à 19 h 15</span><i class="fr" aria-hidden="true"><i style="left:6.7%;width:81.7%"></i></i></li><li data-j="6" data-o="7:00-19:15"><b>Samedi</b><span class="p">7 h à 19 h 15</span><i class="fr" aria-hidden="true"><i style="left:6.7%;width:81.7%"></i></i></li><li data-j="0" data-o="7:00-13:00"><b>Dimanche</b><span class="p">7 h à 13 h</span><i class="fr" aria-hidden="true"><i style="left:6.7%;width:40.0%"></i></i></li></ul></div></div></section>
+</main>
+<footer class="pied"><div class="w"><p class="gn sg">À demain</p><div class="pg"><p>Boulangerie Labechiloa<br>8 rue Louis-Fortuné Loquin, 64500 Saint-Jean-de-Luz</p><p><a href="tel:+33559851259">05 59 85 12 59</a><br>Ouvert tous les jours, dès 7 h.</p><p><a href="https://safetonestudio.com/mentions-legales/">Mentions légales</a><br>Proposition de site par<br><a href="https://safetonestudio.com/">SafeTone Studio</a></p></div></div></footer>
+<a class="bas b" href="#panier" id="bas" hidden></a>
+<script type="application/json" id="reglages">{"exemple":true,"email":"","nom":"Boulangerie Labechiloa","feries":"ferme","fermetures":[]}</script>
+<script src="socle/site.js"></script>
+<script src="app.js"></script>
+<script src="socle/relief.js"></script>
+</body>
+</html>

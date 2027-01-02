@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Les Jardins 2 David, jardinerie, animalerie et décoration à Janville-en-Beauce (proposition de SafeTone Studio)</title>
+<meta name="description" content="Proposition de site préparée par SafeTone Studio pour Les Jardins 2 David. Ce n'est pas son site officiel.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="socle/relief.css">
+<link rel="stylesheet" href="socle/base.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--acc:#e2733d;--acc-t:#1f0d04;--nuit:#23402c;--fond:#e9efe3;--pan:#d5e0ca;--papier:#fcfdfa;--encre:#182a1d;--doux:#4d6252;--ciel1:#e2733d;--jt1:#1f0d04;--ciel2:#d5e0ca;--jt2:#182a1d;--ciel3:#23402c}</style>
+</head>
+<body class="o-gauche j-cartes sans-heure">
+<p class="exemple">Proposition préparée pour Les Jardins 2 David par <a href="https://safetonestudio.com/">SafeTone Studio</a>. Ce n'est pas le site officiel. Photos provisoires, textes à valider ensemble.</p>
+<header class="tete" id="haut"><a class="nom" href="#haut">Les Jardins 2 David</a><nav aria-label="Menu"><a href="#journee">Rayons</a><a href="#carte">Ma liste</a><a href="#gateaux">Conseils</a><a href="#venir">Horaires</a></nav><a class="b" href="#carte">Ma liste</a></header>
+<main>
+<section class="hero" id="hero" style="--lo:1.00">
+ <div class="hero-t"><h1>Le jardin, les bêtes et la maison</h1><p class="lead">Les Jardins 2 David, à Janville-en-Beauce. Produits de jardin, animalerie et décoration, dedans comme dehors.</p><p class="etat" id="etat" aria-live="polite">Ouvert du mardi au samedi.</p><div class="act"><a class="b" href="#carte">Faire mettre de côté</a><a class="b s" href="#venir">Venir à la boutique</a></div></div>
+ <figure id="miche"><img src="img/pots.webp" width="960" height="640" alt="Plantes en pots accrochées à un mur sombre" style="object-position:50% 50%" fetchpriority="high"></figure>
+</section>
+<section class="journee" id="journee" data-scene data-pas="0" data-nb="4"><div class="j-fixe">
+ <div class="w tj"><div><h2 data-mots>Par où commence la visite ?</h2><p>Quatre rayons, et de bonnes raisons de traîner.</p></div></div>
+ <div class="bande" id="bande"><button type="button" class="pan on" data-t="" aria-pressed="true"><img src="img/fleurs.webp" width="960" height="720" alt="Fleurs de toutes les couleurs" loading="lazy" ><span class="et"><b>Le jardin</b><span class="d">Plantes à massif, terreau et produits de jardin.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/lapin.webp" width="960" height="640" alt="Petit lapin" loading="lazy" ><span class="et"><b>Les animaux</b><span class="d">De quoi prendre soin d’eux.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/aloe.webp" width="960" height="1438" alt="Aloès dans un cache-pot tressé" loading="lazy" ><span class="et"><b>Dedans</b><span class="d">Plantes et décoration pour la maison.</span></span></button><button type="button" class="pan" data-t="" aria-pressed="false"><img src="img/terrasse.webp" width="960" height="558" alt="Pot en terre cuite sur une terrasse" loading="lazy" ><span class="et"><b>Dehors</b><span class="d">Décoration pour la terrasse et le jardin.</span></span></button></div>
+</div></section>
+<section class="carte" id="carte"><div class="w">
+ <div class="tc"><h2 data-mots>Votre liste pour le jardin</h2><p>Touchez ce qu’il vous faut. Le magasin vérifie, vous rappelle et met de côté.</p></div>
+ <form id="commande" class="gc"><div class="feuille" data-pose><div class="gr"><figure><img src="img/bulbes.webp" width="960" height="1440" alt="Bulbes et ciseaux de jardin" loading="lazy" ></figure><div><h3>Jardin</h3><ul><li data-p="0"><span><b>Plantes à massif</b><i>Soleil ou ombre ?</i></span></li><li data-p="0"><span><b>Terreau</b><i>Dites-nous pour quel usage</i></span></li><li data-p="0"><span><b>Produits de jardin</b></span></li></ul></div></div><div class="gr"><figure><img src="img/chat.webp" width="960" height="640" alt="Chat noir" loading="lazy" ></figure><div><h3>Animalerie</h3><ul><li data-p="0"><span><b>Alimentation</b><i>Précisez l’animal</i></span></li><li data-p="0"><span><b>Accessoires</b></span></li></ul></div></div><div class="gr"><figure><img src="img/caisse.webp" width="960" height="1200" alt="Fleurs et flacons dans une caisse en bois" loading="lazy" ></figure><div><h3>Décoration</h3><ul><li data-p="0"><span><b>Pour la maison</b></span></li><li data-p="0"><span><b>Pour la terrasse</b></span></li></ul></div></div></div>
+ <div class="panier" id="panier"><div class="ticket"><h3>Votre liste</h3><p class="vide" id="vide">Touchez + à côté d'un produit pour l'ajouter.</p><ul id="lignes"></ul><p class="total" id="total" hidden><span>Prix confirmé par le magasin</span><b></b></p>
+  <div class="ch2"><label for="c-jour"><span>Jour du retrait</span><select id="c-jour" name="jour"></select></label><label for="c-heure"><span>Heure</span><select id="c-heure" name="heure"></select></label></div><label for="c-nom"><span>Votre nom</span><input id="c-nom" name="nom" required data-m="Indiquez votre nom." autocomplete="name" type="text"></label><label for="c-tel"><span>Votre téléphone</span><input id="c-tel" name="tel" required data-m="Indiquez votre téléphone, pour vous joindre en cas de souci." autocomplete="tel" type="tel" inputmode="tel"></label>
+  <button class="b">Envoyer ma liste</button><output class="retour" aria-live="polite"></output></div></div></form>
+</div></section>
+<section class="gateaux" id="gateaux"><figure class="g1"><img src="img/potager.webp" width="960" height="640" alt="Potager en pleine pousse" loading="lazy" data-fond="9"></figure>
+ <div class="gt"><h2 data-mots>Une plante qui fait la tête ?</h2><p>Prenez une photo de la feuille, notez l’exposition et l’arrosage, puis passez nous voir. À deux, on trouve plus vite.</p><p class="tel" data-monte="2"><a href="tel:+33237241907">02 37 24 19 07</a></p></div>
+ <figure class="g2" data-flotte="50"><img src="img/oiseau.webp" width="960" height="638" alt="Oiseau posé sur un nichoir" loading="lazy" ></figure></section>
+<section class="venir" id="venir"><div class="w gv"><figure data-rideau><img src="img/jardin-interieur.webp" width="960" height="721" alt="Jardin d’hiver rempli de plantes vertes" loading="lazy" ></figure><div class="vt"><h2 data-mots>Venir au magasin</h2><div class="acces"><p>Avenue du Général de Gaulle, 28310 Janville-en-Beauce</p><p class="liens"><a class="b" href="tel:+33237241907">02 37 24 19 07</a><a class="b s" href="https://www.google.com/maps/search/?api=1&amp;query=Les%20Jardins%202%20David%20Avenue%20du%20G%C3%A9n%C3%A9ral%20de%20Gaulle%2C%2028310%20Janville-en-Beauce">Voir l'itinéraire</a></p></div></div><div class="hor"><h3>Horaires d'ouverture</h3><ul id="horaires" data-d0="8" data-d1="20"><li data-j="1" class="ferme"><b>Lundi</b><span class="p">Fermé</span><i class="fr" aria-hidden="true"></i></li><li data-j="2" data-o="9:30-12:30,14:00-18:30"><b>Mardi</b><span>9 h 30 à 12 h 30</span><span class="p">14 h à 18 h 30</span><i class="fr" aria-hidden="true"><i style="left:12.5%;width:25.0%"></i><i style="left:50.0%;width:37.5%"></i></i></li><li data-j="3" data-o="9:30-12:30,14:00-18:30"><b>Mercredi</b><span>9 h 30 à 12 h 30</span><span class="p">14 h à 18 h 30</span><i class="fr" aria-hidden="true"><i style="left:12.5%;width:25.0%"></i><i style="left:50.0%;width:37.5%"></i></i></li><li data-j="4" data-o="9:30-12:30,14:00-18:30"><b>Jeudi</b><span>9 h 30 à 12 h 30</span><span class="p">14 h à 18 h 30</span><i class="fr" aria-hidden="true"><i style="left:12.5%;width:25.0%"></i><i style="left:50.0%;width:37.5%"></i></i></li><li data-j="5" data-o="9:30-12:30,14:00-18:30"><b>Vendredi</b><span>9 h 30 à 12 h 30</span><span class="p">14 h à 18 h 30</span><i class="fr" aria-hidden="true"><i style="left:12.5%;width:25.0%"></i><i style="left:50.0%;width:37.5%"></i></i></li><li data-j="6" data-o="9:30-12:30,14:00-18:30"><b>Samedi</b><span>9 h 30 à 12 h 30</span><span class="p">14 h à 18 h 30</span><i class="fr" aria-hidden="true"><i style="left:12.5%;width:25.0%"></i><i style="left:50.0%;width:37.5%"></i></i></li><li data-j="0" class="ferme"><b>Dimanche</b><span class="p">Fermé</span><i class="fr" aria-hidden="true"></i></li></ul></div></div></section>
+</main>
+<footer class="pied"><div class="w"><p class="gn sg">À bientôt au jardin</p><div class="pg"><p>Les Jardins 2 David<br>Avenue du Général de Gaulle, 28310 Janville-en-Beauce</p><p><a href="tel:+33237241907">02 37 24 19 07</a><br>Ouvert du mardi au samedi.</p><p><a href="https://safetonestudio.com/mentions-legales/">Mentions légales</a><br>Proposition de site par<br><a href="https://safetonestudio.com/">SafeTone Studio</a></p></div></div></footer>
+<a class="bas b" href="#panier" id="bas" hidden></a>
+<script type="application/json" id="reglages">{"exemple":true,"email":"","nom":"Les Jardins 2 David","feries":"ferme","fermetures":[]}</script>
+<script src="socle/site.js"></script>
+<script src="app.js"></script>
+<script src="socle/relief.js"></script>
+</body>
+</html>
